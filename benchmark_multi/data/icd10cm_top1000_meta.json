@@ -1,0 +1,14 @@
+{
+  "rows": 1000,
+  "source_codes": "label_space_phi4_revised_v2_top1000.csv",
+  "source_descriptions": "deleak_fiscaai_full_train.csv (kolom diagnosis, bukan case)",
+  "narratives_indexed": 0,
+  "test_codes": 200,
+  "test_codes_outside_yk": [
+    "D65",
+    "J40",
+    "L52",
+    "R21"
+  ],
+  "test_rows_outside_yk": 8
+}

@@ -1,0 +1,26 @@
+{
+  "case2codes": {
+    "n": 32,
+    "max_new_tokens": 64,
+    "seconds": 3.93,
+    "ms_per_row": 122.7,
+    "tokens_per_s": 56.3,
+    "mean_output_tokens": 6.9
+  },
+  "codes2case": {
+    "n": 32,
+    "max_new_tokens": 64,
+    "seconds": 5.8,
+    "ms_per_row": 181.1,
+    "tokens_per_s": 133.5,
+    "mean_output_tokens": 24.2
+  },
+  "case2expl": {
+    "n": 32,
+    "max_new_tokens": 64,
+    "seconds": 3.44,
+    "ms_per_row": 107.5,
+    "tokens_per_s": 59.0,
+    "mean_output_tokens": 6.3
+  }
+}

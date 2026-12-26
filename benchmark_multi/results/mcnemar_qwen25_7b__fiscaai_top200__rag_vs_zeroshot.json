@@ -1,0 +1,12 @@
+{
+  "model": "qwen25_7b",
+  "dataset": "fiscaai_top200",
+  "n": 400,
+  "zero_exact": 0.1025,
+  "rag_exact": 0.5325,
+  "delta": 0.43,
+  "b": 10,
+  "c": 182,
+  "statistic": 152.296875,
+  "pvalue": 5.456850855481015e-35
+}

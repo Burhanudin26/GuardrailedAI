@@ -1,0 +1,12 @@
+{
+  "model": "openbiollm_8b",
+  "dataset": "fiscaai_top200",
+  "n": 400,
+  "zero_exact": 0.0025,
+  "rag_exact": 0.025,
+  "delta": 0.022500000000000003,
+  "b": 0,
+  "c": 9,
+  "statistic": 7.111111111111111,
+  "pvalue": 0.007660761135179461
+}

@@ -1,0 +1,29 @@
+# Raw & derived datasets (NOT committed — regenerate via scripts)
+fiscaai_original.csv
+fiscaai_train.csv
+fiscaai_test.csv
+deleak_fiscaai*.csv
+benchmark_multi/data/fiscaai_top200_test.csv
+benchmark_multi/data/fewshot_*.json
+benchmark_multi/data/meta.json
+benchmark_multi/data/*.npy
+
+# Base models, caches & training checkpoints (LoRA final adapter IS kept)
+models/
+_hf_cache/
+trained_models/
+**/checkpoints/
+*.part
+
+# Python / Jupyter / OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log

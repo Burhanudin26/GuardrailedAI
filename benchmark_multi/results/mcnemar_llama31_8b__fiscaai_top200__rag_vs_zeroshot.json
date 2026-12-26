@@ -1,0 +1,12 @@
+{
+  "model": "llama31_8b",
+  "dataset": "fiscaai_top200",
+  "n": 400,
+  "zero_exact": 0.03,
+  "rag_exact": 0.495,
+  "delta": 0.46499999999999997,
+  "b": 3,
+  "c": 189,
+  "statistic": 178.25520833333334,
+  "pvalue": 1.1651696645190967e-40
+}

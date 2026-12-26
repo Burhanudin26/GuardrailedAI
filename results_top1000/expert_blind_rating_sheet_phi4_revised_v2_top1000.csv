@@ -1,0 +1,811 @@
+﻿case_id,icd_code,diagnosis,ground_truth_case,multi_turn_transcript,generated_formative_feedback,R1_Plausibility,R1_Factuality,R1_NoSpoiler,R1_FeedbackUtility,R2_Plausibility,R2_Factuality,R2_NoSpoiler,R2_FeedbackUtility,Clinical_Notes_Optional
+0,M88.9,Osteitis deformans of unspecified bone,"The patient has a history of mild specific clinical pain and occasional specific clinical deformities noted during routine check-ups over the past year.The patient complains of specific clinical pain, joint stiffness, and an increase in hat size. No signs of infection such as fever, warmth, or redness over the affected specific clinical.X-rays reveal characteristic findings of specific clinical specific clinical, including specific clinical enlargement, cortical thickening, and a 'mosaic' pattern of lamellar specific clinical.Paget's disease of specific clinical,. The patient presents with characteristic specific clinical pain, deformities, and radiographic findings consistent with Paget's disease.The patient's alkaline phosphatase levels are elevated, further supporting the diagnosis of Paget's disease. No signs of infection or necrosis are present.Initiated treatment with bisphosphonates to reduce specific clinical turnover and manage symptoms. Advised the patient on weight-bearing exercises and adequate calcium and vitamin D intake.The patient responded well to treatment, with a decrease in specific clinical pain and improved mobility. Scheduled for follow-up visits to monitor treatment response and disease progression.68MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I've been experiencing specific clinical pain and joint stiffness for the past few months. My hat size has also increased significantly.The patient reports persistent specific clinical pain, joint stiffness, and hat size increase. No signs of infection or inflammation noted upon examination.Prescribed nonsteroidal anti-inflammatory drugs (NSAIDs) for pain management
+Turn 2 (history_present)
+  Doctor : Could you describe more details about signs and fever and how it started?
+  Patient: No fever reported. Started experiencing specific clinical pain and joint stiffness a few months ago. Hat size has been increasing gradually over time. No other significant symptoms noted.The patient was prescribed NSAIDs for pain management and advised on lifestyle modifications to alleviate symptoms. Follow-up scheduled in two weeks.58FemaleCaucasian
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No significant past medical history. No chronic illnesses reported. This is the first time experiencing such symptoms. No history of similar episodes in the past.The patient was prescribed NSAIDs for pain management and advised on lifestyle modifications to alleviate symptoms. Follow-up scheduled in two weeks.58FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from specific clinical pain and joint stiffness, I have noticed an increase in my hat size over the past few months. No other significant symptoms reported. No fever or signs of infection noted upon examination.IV bisphosphonates initiated to reduce specific clinical turnover and manage symptoms. NSAIDs prescribed for pain management. Follow
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing coughing up bright red blood and night sweats for three weeks?
+  Patient: No, I do not have any respiratory symptoms like coughing up blood. No night sweats reported. The primary concern is the specific clinical pain, joint stiffness, and increase in hat size. No other significant symptoms noted.IV bisphosphonates initiated to reduce specific clinical turnover and manage symptoms. NSAIDs prescribed for
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: No, I do not have any respiratory symptoms like coughing up blood. No night sweats reported. The primary concern is the specific clinical pain, joint stiffness, and increase in hat size. No other significant symptoms noted.IV bisphosphonates initiated to reduce specific clinical turnover and manage symptoms. NSAIDs prescribed for
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing specific clinical pain, joint stiffness, and an increase in hat size. No respiratory symptoms like coughing up blood or night sweats reported. No other significant symptoms noted.IV bisphosphonates initiated to reduce specific clinical turnover and manage symptoms. NSAIDs prescribed for pain management. Follow-up scheduled in six
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I do not have any respiratory symptoms like coughing up blood. No night sweats reported. The primary concern is the specific clinical pain, joint stiffness, and increase in hat size. No other significant symptoms noted.IV bisphosphonates initiated to reduce specific clinical turnover and manage symptoms. NSAIDs prescribed for","List of ICD10-CM codes: M88.9
+
+ Explanation: 
+M88.9: Osteitis deformans of unspecified bone.",,,,,,,,,
+1,J91.0,Malignant pleural effusion,"The patient has a history of lung cancer diagnosed six months ago.The patient presents with worsening, chest pain, and unexplained weight loss.CT scan shows a large specific clinical specific clinical with malignant cells in the specific clinical fluid. Biopsy results confirm metastatic lung adenocarcinoma. (J910) - The presence of malignant cells in the specific clinical fluid, confirmed by biopsy, in a patient with a known primary tumor elsewhere in the body.The patient is experiencing dyspnea at rest and diminished breath sounds on the right lung base. No signs of infection or inflammatory process.Thoracentesis for symptomatic relief, placement of a specific clinical catheter for drainage, and referral to the oncology department for further management.The patient was discharged in stable condition with a specific clinical catheter in place for ongoing drainage. Follow-up with the oncologist scheduled in one week.65FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, Doctor. I've been experiencing worsening, chest pain, and unexplained weight loss over the past few weeks. I also noticed a persistent cough.The CT scan revealed a large specific clinical specific clinical with malignant cells in the specific clinical fluid, consistent with my previous diagnosis of lung cancer. (J910)Patient:
+Turn 2 (history_present)
+  Doctor : Could you describe more details about biopsy and results and how it started?
+  Patient: The biopsy confirmed metastatic lung adenocarcinoma. The symptoms started gradually and have been progressively worsening. I have a history of lung cancer and am concerned about the recurrence.The patient will undergo thoracentesis to drain the specific clinical fluid for symptomatic relief. A multidisciplinary team will discuss further treatment options, including chemotherapy and radiation
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: Yes, I have a history of lung cancer diagnosed six months ago. No other significant medical history reported.The patient will undergo thoracentesis to drain the specific clinical fluid for symptomatic relief. A multidisciplinary team will discuss further treatment options, including chemotherapy and radiation.68FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have, chest pain, and a persistent cough. Dyspnea is the most bothersome symptom, especially at rest. No fever or chills reported. The weight loss is gradual and not associated with any other symptoms.The patient will undergo thoracentesis to drain the specific clinical fluid for symptomatic relief. A multidisciplinary team
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing painful burning sensation during urination and blood in the urine?
+  Patient: No, I have not experienced any urinary symptoms. My primary concern is the worsening, chest pain, and weight loss. The symptoms started gradually and have been progressively worsening. I have a history of lung cancer diagnosed six months ago.The patient will undergo thoracentesis to drain the specific clinical fluid for symptomatic relief. A
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I have a history of lung cancer diagnosed six months ago. The current symptoms of worsening, chest pain, and unexplained weight loss are concerning. No urinary symptoms reported. The CT scan shows a large specific clinical specific clinical with malignant cells in the specific clinical fluid.The patient will undergo thoracentesis to drain the specific
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing worsening, chest pain, and unexplained weight loss. Dyspnea is the most bothersome symptom, especially at rest. No fever or chills reported. The weight loss is gradual and not associated with any other symptoms. I have a history of lung cancer diagnosed six months ago. The CT scan shows a
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I have not received any physical exam findings or test results yet. I am anxious to know the results of the thoracentesis and the CT scan. I am worried about the progression of my lung cancer and the impact of the specific clinical on my quality of life. I have been experiencing worsening, chest pain","List of ICD10-CM codes: J91.0
+
+ Explanation: 
+J91.0: Malignant pleural effusion.",,,,,,,,,
+2,A60.1,Herpesviral infection of perianal skin and rectum,"The patient has a history of occasional specific clinical discomfort but no prior history of similar infections.The patient presents with pain, itching, and redness in the specific clinical area along with small vesicular lesions. No joint abnormalities, neurologic symptoms, or urinary complaints are reported.PCR testing of the specific clinical lesions confirmed the presence of Herpes simplex virus DNA. No evidence of bacterial infection or other viral pathogens was found. (A601): The patient presents with pain, itching, and redness in the specific clinical area along with small vesicular lesions. PCR testing confirmed the presence of Herpes simplex virus DNA in the specific clinical lesions, supporting the diagnosis.Physical examination revealed vesicular lesions in the specific clinical region consistent with a viral etiology. The patient denies any recent antibiotic use or high-risk sexual behaviors. No signs of bacterial infection or other sexually transmitted diseases were noted.The patient was started on oral antiviral therapy (e.g., Acyclovir) to manage the specific clinical infection. Additionally, symptomatic relief measures were advised.The patient responded well to antiviral therapy, with a significant reduction in symptoms. Discharge instructions included completing the course of antivirals and seeking follow-up care if needed.38MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have pain, itching, and redness in my specific clinical area with small vesicular lesions. It started a few days ago and has been progressively worsening.The patient reports discomfort while sitting and walking due to the pain and itching. Physical examination reveals vesicular lesions in the specific clinical area.Prescribed antiviral medication for the specific
+Turn 2 (history_present)
+  Doctor : Could you describe more details about joint and abnormalities and how it started?
+  Patient: No joint abnormalities or neurological symptoms. The symptoms started with pain, itching, and redness in the specific clinical area. PCR testing confirmed the presence of Herpes simplex virus DNA in the specific clinical lesions.The patient was prescribed antiviral medication for the specific clinical lesions. Advised on proper hygiene and to avoid scratching the lesions to prevent
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, this is the first time I've experienced such symptoms. I have no history of chronic illnesses or similar episodes.The patient responded well to the antiviral medication and was discharged with instructions for follow-up in two weeks.42MaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other symptoms reported. Just the pain, itching, and redness in the specific clinical area with vesicular lesions. No joint abnormalities or neurological symptoms. No urinary complaints. PCR testing confirmed the presence of Herpes simplex virus DNA in the specific clinical lesions.The patient was prescribed antiviral medication for the specific clinical lesions. Advised
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing sudden loss of vision in the right eye and ringing in the ears?
+  Patient: No, I do not have any vision loss, ringing in the ears, or other neurological symptoms. The symptoms are localized to the specific clinical area with pain, itching, and redness. PCR testing confirmed the presence of Herpes simplex virus DNA in the specific clinical lesions.The patient was prescribed antiviral medication for the specific clinical lesions
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: No, this is the first time I've experienced such symptoms. I have no history of chronic illnesses or similar episodes.The patient responded well to the antiviral medication and was discharged with instructions for follow-up in two weeks.42MaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have pain, itching, and redness in the specific clinical area along with small vesicular lesions. No other symptoms reported. PCR testing confirmed the presence of Herpes simplex virus DNA in the specific clinical lesions. No history of similar infections or chronic illnesses.Patient was prescribed antiviral medication for the specific clinical lesions. Advised on
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I only received a diagnosis based on the PCR test results confirming the presence of Herpes simplex virus DNA in the specific clinical lesions. No other significant findings reported.42MaleCaucasian","List of ICD10-CM codes: A60.1
+
+ Explanation: 
+A60.1: Herpesviral infection of perianal skin and rectum.",,,,,,,,,
+3,A15.9,Respiratory tuberculosis unspecified,"The patient has a history of recent exposure to a confirmed case of pulmonary specific clinical.The patient presents with a chronic cough, unintentional weight loss, and night sweats.Positive sputum smear for acid-fast bacilli. (ICD-10-CM code A159): The patient presents with a chronic cough, weight loss, night sweats, and a positive sputum smear for acid-fast bacilli, confirming the diagnosis of specific clinical specific clinical.The patient's symptoms and diagnostic tests are consistent with a diagnosis of specific clinical specific clinical. No evidence of miliary specific clinical or specific clinical of the lung.The patient has been started on a standard 6-month course of anti-specific clinical medications including isoniazid, rifampin, ethambutol, and pyrazinamide.The patient responded well to treatment and was discharged home with instructions to complete the full course of anti-specific clinical medications.45MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I've been feeling really tired lately, with a persistent cough and some weight loss. I also have night sweats and a positive sputum test for acid-fast bacilli.The patient reports a chronic cough, unintentional weight loss, night sweats, and a positive sputum test for acid-fast bacilli. These symptoms
+Turn 2 (history_present)
+  Doctor : Could you describe more details about presents and cough and how it started?
+  Patient: My cough has been ongoing for a few weeks, and I've lost about 10 pounds in the last month. I also have night sweats and a positive sputum test for acid-fast bacilli.The patient presents with a chronic cough, unintentional weight loss, night sweats, and a positive sputum test for
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any chronic illnesses or past medical history. This is the first time I've experienced these symptoms.The patient is started on a treatment plan for specific clinical, including a combination of antibiotics and regular follow-ups to monitor progress.45MaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have a chronic cough, unintentional weight loss, night sweats, and a positive sputum test for acid-fast bacilli. No other symptoms reported.45MaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing sudden loss of vision in the right eye and ringing in the ears?
+  Patient: No, I don't have any vision loss, eye pain, or hearing issues. My symptoms are limited to a chronic cough, weight loss, night sweats, and a positive sputum test for acid-fast bacilli.45MaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I have a chronic cough, weight loss, night sweats, and a positive sputum test for acid-fast bacilli. No other symptoms reported.45MaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have a chronic cough, unintentional weight loss, night sweats, and a positive sputum test for acid-fast bacilli. No other symptoms reported.45MaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No specific findings or test results mentioned. The focus is on my chronic cough, weight loss, night sweats, and positive sputum test for acid-fast bacilli.45MaleCaucasian","List of ICD10-CM codes: A15.9
+
+ Explanation: 
+A15.9: Respiratory tuberculosis unspecified.",,,,,,,,,
+4,M25.579,Pain in unspecified ankle and joints of unspecified foot,"The patient has a history of occasional specific clinical sprains due to sports activities but has not reported any significant joint issues before.The patient complains of persistent pain in the specific clinical and specific clinical specific clinical, especially after walking or standing for extended periods. The pain is described as dull and aching, with occasional sharp twinges.X-ray of the specific clinical and specific clinical specific clinical shows no signs of fractures or dislocations. Blood tests indicate no signs of inflammation or infection. - The patient presents with pain in the specific clinical and specific clinical of the specific clinical, consistent with overuse and strain. The pain is localized to these areas and is exacerbated by weight-bearing activities. This aligns with the criteria for assigning the ICD code The patient reports no history of arthritis or other systemic joint conditions. Physical examination reveals tenderness upon palpation of the specific clinical and specific clinical specific clinical, with no visible swelling or redness.Prescribed rest, ice, and elevation for the affected specific clinical and specific clinical. Advised on proper footwear and provided a referral for physical therapy to strengthen the supporting muscles.The patient responded well to conservative treatment and was discharged with instructions for home care and follow-up with the physical therapist in two weeks.45FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, Doctor. I've been experiencing persistent pain in my specific clinical and specific clinical specific clinical, especially after physical activities. It's been bothering me for a while now.The patient reports no history of trauma or injury to the affected areas. Physical examination reveals tenderness and mild swelling in the specific clinical and specific clinical specific clinical.P
+Turn 2 (history_present)
+  Doctor : Could you describe more details about described and aching and how it started?
+  Patient: The pain started gradually a few weeks ago, and it has been persistent since then. It worsens with movement and is relieved partially by rest. No history of trauma or injury to the specific clinical or specific clinical specific clinical.The patient was advised to rest the affected areas, apply ice packs, and take over-the-counter pain
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no significant medical history. This is the first time I've experienced such persistent pain in my specific clinical and specific clinical specific clinical.The patient was prescribed nonsteroidal anti-inflammatory drugs (NSAIDs) for pain management and advised to follow up if symptoms persist or worsen.45FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from the pain in my specific clinical and specific clinical specific clinical, I also have occasional stiffness in my knees and elbows. No other significant symptoms reported.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing coughing up bright red blood and night sweats for three weeks?
+  Patient: No, I haven't experienced any respiratory symptoms like coughing up blood or night sweats. My primary concern is the persistent pain in my specific clinical and specific clinical specific clinical.The patient was discharged with instructions to monitor symptoms, continue NSAIDs for pain relief, and follow up if needed.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I am experiencing persistent pain in my specific clinical and specific clinical specific clinical, along with occasional stiffness in my knees and elbows. No other significant symptoms reported.45FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing persistent pain in my specific clinical and specific clinical specific clinical, especially after physical activity. No other significant symptoms reported.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No specific findings or test results were discussed during the initial consultation. The focus was on symptom management and conservative treatment.The patient was advised on proper footwear, prescribed NSAIDs for pain relief, and referred to a physical therapist for strengthening exercises.45FemaleCaucasian","List of ICD10-CM codes: M25.579
+
+ Explanation: 
+M25.579: Pain in unspecified ankle and joints of unspecified foot.",,,,,,,,,
+5,S12.110A,"Anterior displaced Type II dens fracture, initial encounter for closed fracture","The patient has a history of degenerative disc disease but no previous history of cervical spine fractures.The patient presented with severe neck pain, limited range of motion in the neck, and tenderness over the C2 vertebra.CT scan of the cervical spine revealed an specific clinical specific clinical Type II specific clinical fracture. (ICD-10-CM code S12110A).The patient's physical examination and imaging findings are consistent with an specific clinical specific clinical Type II specific clinical fracture. No other significant injuries were noted.The patient was placed in a rigid cervical collar for immobilization and pain management. Surgical intervention was discussed with the patient.The patient was discharged with instructions for strict activity restriction and follow-up with the spine surgeon.64MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have severe neck pain and limited range of motion in my neck. I also have tenderness over the C2 vertebra.The CT scan confirmed an specific clinical specific clinical Type II specific clinical fracture. No other significant findings.The patient was placed in a cervical collar for stabilization and prescribed pain medication. Surgical intervention may be considered depending
+Turn 2 (history_present)
+  Doctor : Could you describe more details about physical and examination and how it started?
+  Patient: I fell down the stairs and landed on my neck. I immediately felt a sharp pain in my neck and couldn't move it freely. The pain has been persistent since the accident.The patient was advised on neck immobilization and pain management. Surgical consultation scheduled for further evaluation.The patient was discharged in stable condition with instructions for follow-up
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no history of cervical spine fractures or other significant medical conditions.The patient was prescribed pain medication and advised on neck immobilization. Surgical intervention may be considered depending on the patient's progress.56FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have severe neck pain, limited range of motion in the neck, and tenderness over the C2 vertebra. No other significant symptoms reported.The patient was placed in a cervical collar for stabilization and prescribed pain medication. Surgical consultation scheduled for further evaluation.56FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, I do not have a fever or rash. My symptoms are limited to neck pain and tenderness over the C2 vertebra.The patient was discharged with pain management instructions and scheduled for a surgical consultation to evaluate the need for further intervention.56FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with an specific clinical specific clinical Type II specific clinical fracture. (ICD-10-CM code S12110A).The patient's physical examination and imaging findings are consistent with an specific clinical specific clinical Type II specific clinical fracture. No other significant findings noted.The patient was prescribed pain medication and advised
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have severe neck pain, limited range of motion in the neck, and tenderness over the C2 vertebra. No other significant symptoms reported.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any specific test results or physical exam findings. The diagnosis was based on my symptoms and physical examination.45FemaleCaucasian","List of ICD10-CM codes: S12.110A
+
+ Explanation: 
+S12.110A: Anterior displaced Type II dens fracture, initial encounter for closed fracture.",,,,,,,,,
+6,S32.049A,"Unspecified fracture of fourth lumbar vertebra, initial encounter for closed fracture","The patient has no history of specific clinical spine fractures or osteoporosis.The patient presents with acute lower back pain, tenderness over the specific clinical specific clinical specific clinical, and limited range of motion.X-ray of the specific clinical spine shows a transverse fracture line through the body of the specific clinical specific clinical specific clinical. The patient has an unspecified fracture of the specific clinical specific clinical specific clinical, as evidenced by the transverse fracture line through the body of the specific clinical specific clinical specific clinical on X-ray.The patient reports a fall from a ladder, landing on their lower back. Physical examination reveals localized tenderness over the specific clinical specific clinical specific clinical with no neurological deficits.The patient was placed in a thoracolumbosacral orthosis (TLSO) brace for spinal stabilization and pain control. They were prescribed acetaminophen for pain management and advised on activity modification.The patient's pain improved with the brace and medication. They were discharged with instructions for gradual resumption of daily activities and follow-up with an orthopedic specialist in two weeks.58FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have severe lower back pain and tenderness over the specific clinical specific clinical specific clinical. X-ray confirmed a transverse fracture line through the body of the specific clinical specific clinical specific clinical.The patient reports the pain started after lifting a heavy object. No signs of infection or neurological deficits observed.Prescribed pain medication, advised rest,
+Turn 2 (history_present)
+  Doctor : Could you describe more details about specific and clinical and how it started?
+  Patient: I fell from a ladder and landed on my lower back. The pain started immediately and has been persistent since then. No numbness or tingling in my legs.The patient was prescribed pain medication and advised to avoid heavy lifting. Follow-up scheduled in two weeks for reassessment.56FemaleCaucasian
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, this is the first time I've experienced such pain. No history of osteoporosis or spinal fractures.The patient was discharged with pain medication and advised on home care. Follow-up scheduled in two weeks for further evaluation.56FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from the lower back pain, I have mild swelling and bruising over the affected area. No other significant symptoms reported.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, I don't have a fever or rash. My symptoms are localized to the lower back pain and tenderness. No other concerning symptoms reported.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't have a medical diagnosis. The doctor mentioned a specific clinical fracture of the specific clinical specific clinical specific clinical.The patient was discharged in stable condition with instructions for pain management and follow-up care.56FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have acute lower back pain, tenderness over the specific clinical specific clinical specific clinical, and limited range of motion. No fever, rash, or other symptoms reported.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: The patient has tenderness over the specific clinical specific clinical specific clinical and limited range of motion. X-ray confirmed a transverse fracture line through the body of the specific clinical specific clinical specific clinical.The patient was prescribed pain medication and advised on back care. Follow-up appointment scheduled in two weeks.56FemaleCaucasian","List of ICD10-CM codes: S32.049A
+
+ Explanation: 
+S32.049A: Unspecified fracture of fourth lumbar vertebra, initial encounter for closed fracture.",,,,,,,,,
+7,A31.0,Pulmonary mycobacterial infection,"The patient has a history of recurrent respiratory infections and has been experiencing chronic cough and weight loss for the past few months.The patient presents with a chronic cough, weight loss, fatigue, and occasional night sweats.Chest X-ray shows bilateral nodular opacities in the upper lobes of the lungs. Acid-fast bacilli (AFB) smear and culture from sputum are positive for mycobacterium species. (ICD-10-CM code A310): The acid-fast bacilli (AFB) smear and culture from sputum confirm the presence of specific clinical infection in the lungs.The patient has a history of residing in an area with a high prevalence of specific clinical infections. Physical examination reveals decreased breath sounds in the upper lung fields.The patient is started on a combination therapy of rifampin, isoniazid, ethambutol, and pyrazinamide for the treatment of specific clinical infection.The patient responded well to the treatment and showed improvement in symptoms. Discharged home with a prescription for a 6-month course of anti-specific clinical medications. Follow-up scheduled in 2 weeks for monitoring response to treatment.52FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, Doctor. I've been experiencing a chronic cough, weight loss, fatigue, and night sweats for the past few months. I also have a history of recurrent respiratory infections.The patient reports persistent cough, unintentional weight loss, fatigue, and night sweats. Chest X-ray revealed bilateral nodular opac
+Turn 2 (history_present)
+  Doctor : Could you describe more details about bacilli and smear and how it started?
+  Patient: I have a history of exposure to contaminated water sources. The symptoms started gradually and have been persistent for several months. I have been experiencing fatigue and weight loss along with the cough and night sweats.The patient is being started on a regimen of rifampin, isoniazid, pyrazinamide, and eth
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no significant past medical history. This is the first time I've experienced these symptoms. I have been exposed to contaminated water sources recently.The patient is being started on a regimen of rifampin, isoniazid, pyrazinamide, and ethambutol for the treatment of the specific clinical
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have a chronic cough, weight loss, fatigue, and night sweats. I also have a history of recurrent respiratory infections. The chest X-ray showed bilateral nodular opacities in the upper lobes of the lungs.The patient is being started on a regimen of rifampin, isoniazid, py
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing sudden loss of vision in the right eye and ringing in the ears?
+  Patient: No, I have not experienced any vision loss or hearing problems. My primary symptoms are the chronic cough, weight loss, fatigue, and night sweats. The chest X-ray showed bilateral nodular opacities in the upper lobes of the lungs.The patient is being started on a regimen of rifampin, is
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with (ICD-10-CM code A310).The patient is being started on a regimen of rifampin, isoniazid, pyrazinamide, and ethambutol for the treatment of the specific clinical infection.The patient responded well to the treatment and was discharged with
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have a chronic cough, weight loss, fatigue, and night sweats. I also have a history of recurrent respiratory infections. The chest X-ray showed bilateral nodular opacities in the upper lobes of the lungs.The patient is being started on a regimen of rifampin, isoniazid, py
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any physical exam findings or test results. I only received information about my symptoms and the chest X-ray results.The patient is being started on a regimen of rifampin, isoniazid, pyrazinamide, and ethambutol for the treatment of the specific clinical infection","List of ICD10-CM codes: A31.0
+
+ Explanation: 
+A31.0: Pulmonary mycobacterial infection.",,,,,,,,,
+8,T40.2X2A,"Poisoning by other opioids, intentional self-harm, initial encounter","The patient has a history of depression and previous suicide attempts.The patient presents with altered mental status, respiratory depression, and pinpoint pupils.Laboratory tests show the presence of specific clinical in the patient's system. Verbatim EHR quote justifying the code: 'Patient admitted with altered mental status, respiratory depression, and pinpoint pupils, consistent with opioid poisoning. Laboratory tests confirm the presence of specific clinical. History of depression and previous suicide attempts indicate intentional specific clinical-specific clinical.'Patient admitted following an intentional ingestion of specific clinical in a suicide attempt. Initial management includes airway support, administration of naloxone, and psychiatric evaluation.The patient received supportive care, naloxone for opioid toxicity reversal, and was closely monitored in the intensive care unit.The patient responded well to treatment, with resolution of opioid toxicity symptoms. Discharged with psychiatric follow-up for further evaluation and management of underlying mental health conditions.32FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I feel very tired and my breathing is slow. I also have a headache and my pupils are very small.The patient is drowsy and has a respiratory rate of 8 breaths per minute. Pupils are constricted and non-reactive to light. The patient is at risk of respiratory failure.The patient was given nal
+Turn 2 (history_present)
+  Doctor : Could you describe more details about verbatim and quote and how it started?
+  Patient: I accidentally took a higher dose of my prescribed medication. I started feeling very sleepy and my breathing slowed down. I also noticed my pupils were very small and didn't react to light.The patient was closely monitored in the ICU, received naloxone for opioid toxicity reversal, and was started on supportive care. Psychiatric evaluation was
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: I have a history of depression and previous suicide attempts. No other significant medical history.The patient was admitted to the ICU for close monitoring and supportive care. Naloxone was administered for opioid toxicity reversal. Psychiatric evaluation was conducted to assess the patient's mental health status.The patient responded well to treatment and was discharged with a referral
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I feel very tired and my breathing is slow. I also have a headache and my pupils are very small. I accidentally took a higher dose of my prescribed medication.The patient was admitted to the ICU for close monitoring and supportive care. Naloxone was administered for opioid toxicity reversal. Psychiatric evaluation was conducted to assess the
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing chronic joint stiffness in the morning lasting over two hours?
+  Patient: No, I don't have any joint stiffness. My main concern is the altered mental status, respiratory depression, and pinpoint pupils after taking a higher dose of my medication.The patient was closely monitored in the ICU, received naloxone for opioid toxicity reversal, and was started on supportive care. Psychiatric evaluation was conducted to assess
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't know the exact code, but I was admitted due to altered mental status, respiratory depression, and pinpoint pupils after taking a higher dose of my medication.The patient was admitted to the ICU for close monitoring and supportive care. Naloxone was administered for opioid toxicity reversal. Psychiatric evaluation was conducted to assess the patient's
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I accidentally took a higher dose of my medication, leading to altered mental status, respiratory depression, and pinpoint pupils. I don't have any joint stiffness or other symptoms. I am concerned about the effects of the medication overdose.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I didn't receive any specific physical exam findings or test results. I was mainly focused on the altered mental status, respiratory depression, and pinpoint pupils after taking a higher dose of my medication.The patient was closely monitored in the ICU, received naloxone for opioid toxicity reversal, and was started on supportive care. Psychiat","List of ICD10-CM codes: T40.2X2A
+
+ Explanation: 
+T40.2X2A: Poisoning by other opioids, intentional self-harm, initial encounter.",,,,,,,,,
+9,W01.10XA,"Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object, initial encounter","The patient has no history of falls or musculoskeletal disorders.The patient presents with pain and tenderness in the affected area following the specific clinical. There are no signs of neurological deficits or loss of consciousness.X-ray of the affected area shows no fractures or dislocations. (ICD-10-CM code W0110XA)Patient reports specific clinical on a wet floor, specific clinical over a rug, and subsequently hitting their arm specific clinical a table. Physical examination reveals localized tenderness and bruising at the site of impact.Prescribed pain medication for symptomatic relief, advised rest, ice, and elevation of the affected arm.Patient discharged in stable condition with instructions to follow up with primary care provider for further evaluation of healing and resolution of symptoms.42FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been experiencing no history of falls or musculoskeletal disorders.I presents with pain and tenderness in the affected area following the specific clinical.
+Turn 2 (history_present)
+  Doctor : Could you describe more details about there and signs and how it started?
+  Patient: There are no signs of neurological deficits or loss of consciousness.X-ray of the affected area shows no fractures or dislocations.
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no history of falls or musculoskeletal disorders. The pain and tenderness started after the specific clinical.The patient was advised on pain management, rest, and follow-up in case of persistent symptoms.The patient's pain improved with conservative management, and there were no complications upon discharge.45FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No, I have no history of falls or musculoskeletal disorders. The pain and tenderness started after the specific clinical.The patient was advised on pain management, rest, and follow-up in case of persistent symptoms.The patient's pain improved with conservative management, and there were no complications upon discharge.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing unexplained weight gain with purple stretch marks on the abdomen?
+  Patient: No, I have no history of falls or musculoskeletal disorders. The pain and tenderness started after the specific clinical. No unexplained weight gain or purple stretch marks on the abdomen.The patient was advised on pain management, rest, and follow-up in case of persistent symptoms.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I have no history of falls or musculoskeletal disorders. The pain and tenderness started after the specific clinical. No unexplained weight gain or purple stretch marks on the abdomen.The patient was advised on pain management, rest, and follow-up in case of persistent symptoms.45FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have no history of falls or musculoskeletal disorders. The pain and tenderness started after the specific clinical. No unexplained weight gain or purple stretch marks on the abdomen.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any physical exam findings or test results. The focus was on pain management and rest.45FemaleCaucasian","List of ICD10-CM codes: W01.10XA
+
+ Explanation: 
+W01.10XA: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object, initial encounter.",,,,,,,,,
+10,D56.0,Alpha thalassemia,"The patient has a known family history.The patient presents with fatigue,.Lab results show microcytic hypochromic anemia, low MCV, low MCH, and elevated hemoglobin A2 levels. Hemoglobin electrophoresis reveals hemoglobin H inclusions. (ICD-10-CM code D560) - The patient presents with microcytic hypochromic anemia, hemoglobin H inclusions, and genetic confirmation.Genetic testing confirmed with the presence of deletions in the specific clinical-globin gene cluster.The patient was started on folic acid supplementation and referred to a hematologist for further management.The patient's condition improved with the treatment provided, and they were discharged with a plan for regular follow-up with the hematologist.32FemaleAsian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, doctor. I've been feeling extremely tired lately, and I've noticed that I bruise easily. My family has a history of anemia, so I wanted to get checked out.The patient reports persistent fatigue,, and easy bruising. Lab results indicate microcytic hypochromic anemia with low MCV, low
+Turn 2 (history_present)
+  Doctor : Could you describe more details about hemoglobin and electrophoresis and how it started?
+  Patient: I have a family history of specific clinical, and my symptoms are consistent with this condition. The hemoglobin electrophoresis confirmed the presence of hemoglobin H inclusions, which is indicative of specific clinical.The patient was started on iron supplementation and referred to a hematologist for further management.The patient responded well to treatment and was
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any chronic illnesses or past medical history. This is the first time I've experienced these symptoms.The patient was prescribed iron supplements and advised to follow up with a hematologist for further evaluation and management.The patient was discharged in stable condition with instructions to continue iron supplementation and follow up with the hematologist.42
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have been feeling fatigued for the past few weeks, and I've noticed that I bruise easily. My family has a history of specific clinical, so I wanted to get checked out.The patient reports persistent fatigue,, and easy bruising. Lab results indicate microcytic hypochromic anemia with low MCV,
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing Auditory hallucinations telling you to harm yourself?
+  Patient: No, I haven't experienced any auditory hallucinations. My primary concern is the fatigue and bruising. I have a family history of specific clinical, which prompted me to seek medical attention.The patient was started on iron supplementation and referred to a hematologist for further evaluation and management.42FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I was diagnosed with (ICD-10-CM code D560) based on the lab results showing microcytic hypochromic anemia, hemoglobin H inclusions, and genetic confirmation.The patient was prescribed iron supplements and advised to follow up with a hematologist for further management.42FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am primarily concerned about my fatigue, easy bruising, and family history of specific clinical. No auditory hallucinations reported. Lab results indicate microcytic hypochromic anemia with hemoglobin H inclusions.The patient was discharged with a prescription for iron supplements and a referral to a hematologist for further evaluation and management
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I haven't received any physical exam findings or test results yet. I am just worried about my fatigue and bruising. I have a family history of specific clinical, which is why I came in today.42FemaleCaucasian","List of ICD10-CM codes: D56.0
+
+ Explanation: 
+D56.0: Alpha thalassemia.",,,,,,,,,
+11,S61.511A,"Laceration without foreign body of right wrist, initial encounter","The patient has no known history of specific clinical injuries or lacerations.The patient presented with a clean specific clinical on the volar aspect of the right specific clinical. The wound was actively bleeding upon arrival.Physical examination revealed a 2 cm long specific clinical on the right specific clinical without any signs of specific clinical specific clinical presence. The patient presented with an approximately 2 cm long specific clinical on the volar aspect of the right specific clinical. The wound was actively bleeding but showed no signs of specific clinical specific clinical involvement.The patient reported that the injury occurred while handling glassware at home. No signs of infection were noted during the examination.The wound was thoroughly cleansed with sterile saline, and a sterile dressing was applied. Tetanus vaccination status was updated, and the patient was prescribed oral antibiotics to prevent infection. Instructions were given for wound care and follow-up.The patient tolerated the procedure well and was discharged home with instructions to monitor the wound for signs of infection and to return for suture removal in 7 days if necessary.35MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have a clean specific clinical on my right specific clinical. No signs of infection or specific clinical specific clinical.The patient is in good general health with no signs of systemic illness. The specific clinical is superficial and does not involve deeper structures.The specific clinical was cleaned, irrigated, and closed with sutures. The patient was
+Turn 2 (history_present)
+  Doctor : Could you describe more details about wound and actively and how it started?
+  Patient: The wound is on my right specific clinical. It started while I was cleaning up broken glass at home. The wound was actively bleeding when I came in.The patient is stable and in good condition. No signs of infection or specific clinical specific clinical involvement. The wound was cleaned, irrigated, and sutured.The patient received
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no history of specific clinical injuries or lacerations. This is the first time I've had a specific clinical like this.The patient was educated on wound care and signs of infection. Prescribed oral antibiotics and instructed on wound care at home.The patient was discharged in stable condition with instructions for wound care and a
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other symptoms. Just the specific clinical on my right specific clinical.The patient was discharged in stable condition with instructions for wound care and a follow-up appointment in one week.42FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, I don't have any fever or rash. Just the specific clinical on my right specific clinical.The patient was discharged in stable condition with instructions for wound care and a follow-up appointment in one week.42FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't know the specific medical diagnosis name or ICD-10 code. I only know that I have a specific clinical on my right specific clinical.The patient was educated on wound care and signs of infection. Prescribed oral antibiotics and instructed on wound care at home.The patient was discharged in stable condition with instructions for wound care and
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have a specific clinical on my right specific clinical. No other symptoms or complaints.42FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I didn't receive any test results or specific physical exam findings. Just the diagnosis of a specific clinical on my right specific clinical.The patient was educated on wound care and signs of infection. Prescribed oral antibiotics and instructed on wound care at home.42FemaleCaucasian","List of ICD10-CM codes: S61.511A
+
+ Explanation: 
+S61.511A: Laceration without foreign body of right wrist, initial encounter.",,,,,,,,,
+12,N20.1,Calculus of ureter,"The patient has no history of chronic kidney disease or kidney-related issues.The patient presented with severe right flank pain radiating to the groin, accompanied by hematuria.CT scan revealed a 5mm specific clinical lodged in the right distal specific clinical, causing mild hydronephrosis. (N201): specific clinical in specific clinical causing hydronephrosisThe patient's symptoms and diagnostic imaging are consistent with a diagnosis of ureteral specific clinical. No signs of chronic kidney disease or other kidney pathologies were noted.The patient was given IV fluids for hydration and pain management. A urology consult was requested for possible lithotripsy.The patient was discharged in stable condition with scheduled lithotripsy for the ureteral specific clinical.45FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have severe right flank pain radiating to my groin, along with hematuria. CT scan showed a 5mm specific clinical in my right distal specific clinical causing mild hydronephrosis.The patient is in significant discomfort due to the ureteral stone. Immediate intervention is necessary to relieve the obstruction and prevent
+Turn 2 (history_present)
+  Doctor : Could you describe more details about specific and clinical and how it started?
+  Patient: I started experiencing severe right flank pain a few days ago. The pain radiates to my groin, and I noticed blood in my urine. The CT scan confirmed a 5mm specific clinical in my right distal specific clinical causing mild hydronephrosis.The patient is scheduled for a ureteroscopy to remove the stone
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no history of chronic kidney disease or kidney-related issues. This is the first time I've experienced such severe pain and hematuria.The patient underwent a successful ureteroscopy to remove the ureteral stone. Post-procedure, the patient's pain significantly improved, and hematuria resolved. The patient was
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: My pain has significantly improved post-procedure. I am feeling much better now. No other complaints at the moment.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing blurred double vision and drooping of the upper eyelid?
+  Patient: No, I have not experienced any visual disturbances or eyelid drooping. My primary concern was the severe pain and hematuria. The ureteroscopy resolved the issue effectively.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I was diagnosed with ureteral specific clinical causing hydronephrosis. The ureteroscopy successfully removed the ureteral stone, resolving the pain and hematuria.45FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I had severe right flank pain with hematuria. The CT scan showed a 5mm specific clinical in the right distal specific clinical causing mild hydronephrosis. Ureteroscopy successfully removed the stone, and my pain has significantly improved.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any physical exam findings or test results. I only received information about the ureteral specific clinical and the successful ureteroscopy procedure.45FemaleCaucasian","List of ICD10-CM codes: N20.1
+
+ Explanation: 
+N20.1: Calculus of ureter.",,,,,,,,,
+13,T45.1X6A,"Underdosing of antineoplastic and immunosuppressive drugs, initial encounter","The patient has a history of stage III colorectal cancer and has been undergoing chemotherapy with specific clinical specific clinical for the past six months.The patient reports fatigue and, which started shortly after the last round of chemotherapy.Lab results show decreased white blood cell count, which is consistent with the underdosing of specific clinical specific clinical. Verbatim EHR quote justifying the code: 'Patient presents with symptoms of fatigue and following chemotherapy, with lab results showing decreased white blood cell count, indicating underdosing of specific clinical and specific clinical specific clinical.'The physician notes that the patient's symptoms are suggestive of underdosing rather than adverse effects or poisoning. The patient denies any intentional medication errors or self-harm.The patient will receive a higher dose of specific clinical and specific clinical specific clinical for the next cycle of chemotherapy to compensate for the underdosing.The patient's condition improved after receiving the correct dosage of medications. Discharged with instructions for follow-up blood tests to monitor white blood cell count.58FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, doctor. I've been feeling really tired and weak lately, and I think it might be because of the chemotherapy. I also noticed that my white blood cell count has been low since the last treatment.The patient reports fatigue and, which started shortly after the last round of chemotherapy. Lab results show decreased white blood cell
+Turn 2 (history_present)
+  Doctor : Could you describe more details about verbatim and quote and how it started?
+  Patient: Sure, I started feeling fatigued and weak after the last chemotherapy session. I also noticed that my white blood cell count has been low since then. I think it might be due to the underdosing of the specific clinical specific clinical.The patient reports fatigue and, which started shortly after the last round of chemotherapy. Lab
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any chronic illnesses or past medical history. This is the first time I've experienced these symptoms after the chemotherapy.The patient will be closely monitored for the next few weeks to assess the response to the adjusted chemotherapy regimen. A follow-up appointment is scheduled in two weeks to review the treatment plan.58FemaleC
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from fatigue and weakness, I also have mild headaches and occasional dizziness. No other significant symptoms reported.IV fluids administered to maintain hydration. Chemotherapy dosage adjusted based on the patient's weight and white blood cell count. Patient advised to follow up in two weeks for further evaluation.58FemaleC
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing chronic joint stiffness in the morning lasting over two hours?
+  Patient: No, I don't have any joint stiffness. My symptoms are mainly fatigue, weakness, headaches, and dizziness. No other joint-related issues reported.58FemaleC
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with underdosing of specific clinical specific clinical, which is why I am experiencing these symptoms. No other significant findings or diagnoses reported.58FemaleC
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing fatigue, weakness, headaches, and dizziness, which started after the last chemotherapy session. No other significant symptoms reported.58FemaleC
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any physical exam findings or test results. The focus was on the symptoms I reported and the history of underdosing of specific clinical specific clinical.The patient was advised to continue the current chemotherapy regimen and to follow up for further evaluation of the symptoms.58FemaleC","List of ICD10-CM codes: T45.1X6A
+
+ Explanation: 
+T45.1X6A: Underdosing of antineoplastic and immunosuppressive drugs, initial encounter.",,,,,,,,,
+14,B95.0,"Streptococcus, group A, as the cause of diseases classified elsewhere","The patient has a history of recurrent streptococcal infections.The patient presented with a sore throat, fever, and swollen tonsils.Rapid strep test came back positive for specific clinical A specific clinical. (ICD-10-CM code B950): The patient presented with a sore throat, fever, and positive rapid strep test for specific clinical A specific clinical.The patient has a history of recurrent streptococcal infections and currently presents with typical symptoms of specific clinical A specific clinical infection. The rapid strep test confirmed the diagnosis.Prescribed a 10-day course of amoxicillin for the streptococcal infection.The patient responded well to treatment and was discharged in good condition.32FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have a sore throat, fever, and swollen tonsils. I also have a history of recurrent streptococcal infections.The patient is diagnosed with acute streptococcal pharyngitis based on the positive rapid strep test and clinical presentation. No other significant findings on physical examination.Prescribed a
+Turn 2 (history_present)
+  Doctor : Could you describe more details about presented and throat and how it started?
+  Patient: I have a sore throat, fever, and swollen tonsils. The symptoms started a few days ago and have been progressively worsening. I have a history of recurrent streptococcal infections.The patient was started on a course of antibiotics to treat the acute streptococcal pharyngitis. Advised on supportive
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no significant past medical history. This is the first time I have experienced these symptoms.The patient responded well to treatment and was discharged home with a prescription for antibiotics. Advised to complete the full course of antibiotics and follow up if symptoms persist or worsen.32FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have a sore throat, fever, and swollen tonsils. No other significant symptoms reported. No history of recent travel or exposure to sick contacts. No known drug allergies.The patient was prescribed a 10-day course of amoxicillin for the acute streptococcal pharyngitis. Advised on supportive care
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing sharp radiating pain from the lower back down to the big toe?
+  Patient: No, I do not have any lower back pain or radiating pain to the big toe. My symptoms are localized to the throat and tonsils. No other significant complaints reported. No history of recent trauma or injury. No known drug allergies. No history of recent travel or exposure to sick contacts. No other significant findings
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with acute streptococcal pharyngitis and prescribed a 10-day course of amoxicillin. No other significant findings or diagnoses reported. No history of recent travel or exposure to sick contacts. No known drug allergies. No other significant complaints reported. No history of recent trauma or injury
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have a sore throat, fever, and swollen tonsils. No other significant symptoms reported. No history of recent travel or exposure to sick contacts. No known drug allergies. No other significant complaints reported. No history of recent trauma or injury. No other significant findings. No history of lower back pain or radiating pain
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any physical exam findings or test results. The diagnosis was based on my symptoms and the positive rapid strep test. No other significant findings reported. No history of recent travel or exposure to sick contacts. No known drug allergies. No other significant complaints reported. No history of recent trauma or","List of ICD10-CM codes: B95.0
+
+ Explanation: 
+B95.0: Streptococcus, group A, as the cause of diseases classified elsewhere.",,,,,,,,,
+15,B35.4,Tinea corporis,"The patient has no history of immunosuppression or recent antibiotic use, which could predispose to fungal infections like candidiasis.The patient presents with well-defined, erythematous, scaly lesions with raised borders on the trunk and extremities. There are no signs of nail involvement, ruling out (B351).KOH examination of skin scrapings shows hyphae and spores, confirming the presence of dermatophytes consistent. (B354): Verbatim_EHR_quote_justifying_the_codeClinical examination reveals classic annular lesions with central clearing, a hallmark. No signs of interdigital scaling or maceration, excluding (B353).Prescribed topical antifungal cream to be applied twice daily for four weeks. Advised on hygiene measures to prevent recurrence.The patient responded well to treatment with resolution of lesions and no signs of secondary bacterial infection. Discharged with instructions for follow-up in case of relapse.42FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have these itchy, red patches on my skin that have been bothering me for a while. They are raised and have a scaly texture. I haven't been on any antibiotics recently, and I don't have any history of immunosuppression.The patient reports a gradual onset of the lesions over the past few weeks. Physical
+Turn 2 (history_present)
+  Doctor : Could you describe more details about there and signs and how it started?
+  Patient: The lesions are mostly on my arms and legs. They are itchy and have a raised, scaly appearance. I noticed them a few weeks ago and have been trying to avoid scratching them.The patient was prescribed topical antifungal cream to apply twice daily for four weeks. Advised on proper hygiene and to avoid sharing personal items
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any chronic conditions or past skin issues like this. I haven't been on any long-term medications or antibiotics.The patient was educated on the importance of completing the full course of antifungal treatment and to follow up if the lesions persist or worsen.42FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other symptoms apart from the skin lesions. I feel fine otherwise. No fever, cough, or other systemic symptoms. Just the skin issue bothering me.The patient was discharged with instructions to apply the antifungal cream as prescribed and to follow up in four weeks for a reevaluation of the skin lesions.42FemaleCauc
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing sharp radiating pain from the lower back down to the big toe?
+  Patient: No, I haven't had any pain like that. Just the skin lesions on my arms and legs. No other symptoms at all. Just the itching and the scaly appearance of the lesions.The patient was reassured about the benign nature of the skin lesions and advised to continue the antifungal treatment. Follow-up scheduled in four
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't know what the diagnosis is. I just have these skin lesions that are itchy and scaly. No other symptoms or medical history to report.The patient was educated on the benign nature of the skin lesions and the importance of completing the full course of antifungal treatment. Follow-up scheduled in four weeks for reevaluation.
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have itchy, scaly skin lesions on my arms and legs. No other symptoms or medical history to report. Just the skin issue bothering me. No pain, fever, cough, or other systemic symptoms. Just the skin lesions.The patient was discharged with instructions to continue the antifungal cream as prescribed and to follow up
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I didn't receive any test results or specific physical exam findings. Just the diagnosis of the skin lesions and the prescription for antifungal cream. No other medical issues discussed. Just the skin problem. No other symptoms or medical history to report. Just the skin lesions. No pain, fever, cough, or other systemic","List of ICD10-CM codes: B35.4
+
+ Explanation: 
+B35.4: Tinea corporis.",,,,,,,,,
+16,R77.8,Other specified abnormalities of plasma proteins,"The patient has a history of recurrent infections and chronic liver disease.The patient presents with edema in the lower extremities and ascites.Laboratory tests show significantly decreased levels of multiple specific clinical specific clinical. (R778)The patient's condition is consistent with specific clinical protein specific clinical, explaining the edema and ascites. Further workup is needed to determine the underlying cause.The patient was started on diuretics and referred to a specialist for further evaluation.The patient was discharged in stable condition with close follow-up recommended for ongoing management of the specific clinical protein specific clinical.56FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, doctor. I've been experiencing swelling in my legs and abdomen, along with fatigue and weight loss. I also have a history of chronic liver disease.The patient reports worsening edema and ascites over the past few weeks. Physical examination reveals pitting edema in the lower extremities and a palpable fluid shift in the abdomen
+Turn 2 (history_present)
+  Doctor : Could you describe more details about condition and consistent and how it started?
+  Patient: I have a history of chronic liver disease, and recently, my symptoms have worsened. I noticed swelling in my legs and abdomen, along with fatigue and weight loss. The edema and ascites have been progressively increasing over the past few weeks.The patient presents with classic symptoms of specific clinical protein specific clinical, including edema,
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: Yes, I have a history of chronic liver disease, which has been managed with medications. I have experienced similar episodes of edema and ascites in the past, usually triggered by infections or medication changes.The patient is started on diuretics to manage the edema and ascites. Close monitoring of liver function tests and specific clinical
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I feel fatigued and have lost weight recently. My legs and abdomen are swollen, and I have difficulty breathing when lying down. I also have a history of chronic liver disease.The patient is started on diuretics to manage the edema and ascites. Close monitoring of liver function tests and specific clinical is recommended. The
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing asymmetrical weakness on one side of the face and slurred speech?
+  Patient: No, I don't have any facial droop or speech difficulties. My main concerns are the swelling, fatigue, and weight loss. I have a history of chronic liver disease, which has been managed with medications.The patient is started on diuretics to manage the edema and ascites. Close monitoring of liver function tests and
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't know the exact medical diagnosis name or ICD-10 code. I was just concerned about my symptoms and the recent weight loss. My main focus is on managing the edema and ascites.The patient is started on diuretics to manage the edema and ascites. Close monitoring of liver function tests and specific clinical is
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing edema in my lower extremities, ascites, fatigue, weight loss, and difficulty breathing when lying down. I also have a history of chronic liver disease. No facial droop or speech difficulties reported. My main concern is managing the swelling and weight loss. I am being started on diuretics to
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I didn't receive any specific physical exam findings or test results yet. I am just worried about my symptoms and the recent weight loss. I have a history of chronic liver disease, which has been managed with medications. I am being started on diuretics to manage the edema and ascites. Close monitoring of liver","List of ICD10-CM codes: R77.8
+
+ Explanation: 
+R77.8: Other specified abnormalities of plasma proteins.",,,,,,,,,
+17,K11.23,Chronic sialoadenitis,"The patient has a history of recurrent episodes of swelling and pain in the salivary glands.The patient presents with persistent swelling and tenderness in the submandibular area, aggravated during meals.Ultrasound imaging shows chronic inflammation of the submandibular salivary gland with ductal dilation. (K1123) - Chronic inflammation of the salivary glands, supported by imaging findings of ductal dilation.Patient reports discomfort while eating due to the swelling in the submandibular area. Physical examination reveals palpable enlargement of the left submandibular gland with tenderness.Prescribed warm compresses, increased fluid intake, and sialogogues to promote salivary flow. Follow-up in two weeks for re-evaluation.The patient responded well to conservative management and was discharged with instructions to continue home care measures.45FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been experiencing swelling and pain in my salivary glands, especially during meals. The swelling is persistent and tender in the submandibular area.The patient reports discomfort while eating due to the swelling in the submandibular area. Physical examination reveals tenderness and swelling in the submandibular region. Ultras
+Turn 2 (history_present)
+  Doctor : Could you describe more details about inflammation and salivary and how it started?
+  Patient: The swelling in my salivary glands has been ongoing for a few weeks. It started gradually and has been progressively worsening. I have been experiencing pain and tenderness in the submandibular area, especially during meals. The swelling is not relieved by warm compresses.The patient reports discomfort while eating due to the swelling in
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no significant medical history. This is the first time I have experienced such symptoms. I have not had any similar episodes in the past.The patient was advised to maintain good oral hygiene, stay hydrated, and apply warm compresses to the affected area. Follow-up in two weeks for reassessment.45Female
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from the swelling and tenderness in the submandibular area, I have been experiencing occasional dry mouth and difficulty swallowing. No fever or systemic symptoms reported. No history of recent dental procedures or trauma to the face.The patient was prescribed sialogogues to stimulate saliva production and advised to follow up if symptoms worsen or
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing generalized tonic-clonic seizures lasting more than five minutes?
+  Patient: No, I have not experienced any seizures. My primary concern is the swelling and pain in my salivary glands. No other neurological symptoms reported.45Female
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I have been experiencing persistent swelling and tenderness in the submandibular area, aggravated during meals. No history of generalized tonic-clonic seizures or other neurological symptoms. No fever or systemic symptoms reported. No recent dental procedures or trauma to the face.The patient was advised to maintain good oral hygiene, stay hydrated, and apply
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have been experiencing persistent swelling and tenderness in the submandibular area, aggravated during meals. No fever or systemic symptoms reported. No history of generalized tonic-clonic seizures or other neurological symptoms. No recent dental procedures or trauma to the face.45Female
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I have not received any test results or physical exam findings yet. I am just concerned about the swelling and pain in my salivary glands.45Female","List of ICD10-CM codes: K11.23
+
+ Explanation: 
+K11.23: Chronic sialoadenitis.",,,,,,,,,
+18,S52.572A,"Other intraarticular fracture of lower end of left radius, initial encounter for closed fracture","The patient has no history of fractures or bone-related issues.The patient presented with localized pain, swelling, and limited range of motion in the left wrist following a fall.X-ray imaging revealed an specific clinical fracture at the lower end of the left specific clinical.Other specific clinical fracture of the lower end of the left specific clinical, initial encounter for a specific clinical fracture. The patient sustained an specific clinical fracture at the distal end of the left specific clinical.The patient's physical examination indicated tenderness, swelling, and bruising over the left wrist. X-ray confirmed the presence of an specific clinical fracture at the distal end of the left specific clinical.The patient was placed in a splint for stabilization and prescribed pain medication. Orthopedic follow-up was scheduled.The patient was discharged in stable condition with instructions to follow up with the orthopedic specialist for further management.42FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I fell and hurt my left wrist. It's swollen and painful, especially when I try to move it. X-ray showed a fracture at the lower end of the left specific clinical.The patient reports a fall onto an outstretched hand, leading to immediate pain and swelling in the left wrist. Physical examination revealed tenderness and limited
+Turn 2 (history_present)
+  Doctor : Could you describe more details about sustained and specific and how it started?
+  Patient: I slipped on a wet floor and landed on my left hand. I felt immediate pain and swelling in my left wrist. I can't move it well without significant discomfort.The patient was given a splint for immobilization and prescribed pain medication. Follow-up appointment scheduled in two weeks for reevaluation.42FemaleCaucasian
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, this is the first time I've had a fracture like this. I have no other significant medical history.The patient was educated on home care measures, signs of complications, and the importance of follow-up care. Prescribed acetaminophen for pain management and advised to avoid using the left wrist for heavy activities.42Female
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from the wrist pain, I have mild swelling in my left ankle. No other significant symptoms. No numbness or tingling in the fingers. No history of similar injuries in the past.42Female
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, I don't have a fever or rash. My symptoms are localized to the left wrist and ankle. No other concerning symptoms reported.42Female
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't have a medical history of fractures or bone-related issues. The current diagnosis is an specific clinical fracture of the lower end of the left specific clinical, initial encounter for a specific clinical fracture.42Female
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I fell and injured my left wrist and ankle. The wrist is painful and swollen, and the ankle is mildly swollen too. No other significant symptoms. No fever or rash. No numbness or tingling in the fingers. No history of similar injuries in the past.42Female
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I haven't received any test results yet. The diagnosis was based on the physical examination findings of tenderness, swelling, and bruising over the left wrist and ankle. No other concerning symptoms reported.42Female","List of ICD10-CM codes: S52.572A
+
+ Explanation: 
+S52.572A: Other intraarticular fracture of lower end of left radius, initial encounter for closed fracture.",,,,,,,,,
+19,I80.01,Phlebitis and thrombophlebitis of superficial vessels of right lower extremity,"The patient has a history of varicose veins in the right lower specific clinical, which has been managed conservatively with compression stockings.The patient presents with localized redness, warmth, and tenderness along the right lower specific clinical. There is no swelling or discoloration noted in the limb.Doppler ultrasound of the right lower specific clinical shows specific clinical vein thrombosis without evidence of deep vein involvement. Verbatim: (ICD-10-CM code I8001).Physical examination reveals erythema and warmth along the course of the specific clinical veins in the right lower specific clinical. The patient denies any chest pain, dyspnea, or history of trauma.The patient is advised to elevate the right leg, apply warm compresses, and continue the use of compression stockings. Nonsteroidal anti-inflammatory drugs are prescribed for pain management.The patient's symptoms have improved with conservative management. Discharge instructions include leg elevation, warm compresses, and follow-up with the primary care physician in one week.54FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, Doctor. I've been experiencing some redness, warmth, and tenderness along my right lower specific clinical. It's been bothering me for the past few days.The patient reports localized redness, warmth, and tenderness along the right lower specific clinical. No signs of infection or systemic involvement noted upon examination.Prescribed NSAIDs for
+Turn 2 (history_present)
+  Doctor : Could you describe more details about there and swelling and how it started?
+  Patient: The redness and warmth started a few days ago and has been gradually worsening. I also noticed some swelling along the affected area. No history of trauma or recent surgeries.The patient was advised to elevate the right lower specific clinical, apply warm compresses, and take NSAIDs for pain and inflammation. Follow-up scheduled in one week
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any chronic illnesses or past episodes like this. I've only had varicose veins in the right lower specific clinical before, which were managed conservatively.The patient was discharged with instructions to follow up in one week for reassessment. Advised to continue NSAIDs and elevate the right lower specific clinical.
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Apart from the redness, warmth, and tenderness in my right lower specific clinical, I feel a bit anxious and worried about the situation. No other significant symptoms reported.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing sudden hearing loss and vertigo?
+  Patient: No, I haven't experienced any sudden hearing loss or vertigo. My primary concern is the redness, warmth, and swelling in my right lower specific clinical. No other significant symptoms reported.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with (ICD-10-CM code I8001).I am a 45FemaleCaucasian. No history of chronic illnesses or previous similar episodes. No sudden hearing loss or vertigo reported. Advised to follow up in one week for reassessment.45FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing redness, warmth, and tenderness in my right lower specific clinical. No other significant symptoms reported. I am feeling a bit anxious and worried about the situation.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No specific findings or test results mentioned yet. Just advised to monitor the symptoms and follow up if they worsen.45FemaleCaucasian","List of ICD10-CM codes: I80.01
+
+ Explanation: 
+I80.01: Phlebitis and thrombophlebitis of superficial vessels of right lower extremity.",,,,,,,,,
+20,M79.671,Pain in right foot,"The patient has a history of occasional specific clinical pain related to prolonged standing and walking, especially after wearing tight-fitting shoes.The patient reports sharp, shooting pain localized specifically in the right specific clinical, exacerbated by weight-bearing activities.X-ray of the right specific clinical shows no signs of fractures or abnormalities, ruling out traumatic causes of pain.: The patient presents with sharp, shooting pain localized in the right specific clinical, exacerbated by weight-bearing activities.Upon physical examination, tenderness is noted in the right specific clinical's plantar region. No swelling, redness, or warmth observed. Range of motion slightly limited due to pain.Prescribed NSAIDs for pain management. Advised rest, ice, and elevation. Recommended wearing comfortable, supportive footwear.The patient's pain in the right specific clinical improved with conservative management. Advised to follow up if symptoms persist.45FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been experiencing sharp, shooting pain in my right specific clinical, especially when I stand or walk for a while.The patient reports that the pain started a few weeks ago and has been gradually worsening. No history of trauma or injury to the specific clinical.Prescribed rest, ice, and elevation. Advised to wear
+Turn 2 (history_present)
+  Doctor : Could you describe more details about swelling and redness and how it started?
+  Patient: No swelling or redness noted. Pain started gradually without any specific injury or trauma to the specific clinical.Patient advised on pain management techniques and to follow up if symptoms persist or worsen.45FemaleCaucasian
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No significant past medical history. No chronic illnesses. This is a new symptom that started recently without any prior episodes of similar pain.The patient was educated on proper footwear and provided with a prescription for over-the-counter pain relief medication. Follow-up scheduled in two weeks.45FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other symptoms reported. Just the pain in the right specific clinical. No numbness, tingling, or in the leg. No history of recent trauma or injury to the specific clinical.Patient advised on pain management techniques and to follow up if symptoms persist or worsen.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing coughing up bright red blood and night sweats for three weeks?
+  Patient: No, I have not experienced any coughing up of bright red blood or night sweats. The pain in the right specific clinical is the only symptom I am currently experiencing.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with pain in the right specific clinical, which is consistent with my current symptoms. No other significant findings or diagnoses reported.The patient was discharged with instructions for pain management and advised to follow up if symptoms persist or worsen.45FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing sharp, shooting pain localized in the right specific clinical, worsened by weight-bearing activities. No other symptoms reported.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any physical exam findings or test results. The diagnosis was based solely on my reported symptoms of sharp, shooting pain in the right specific clinical.The patient was prescribed pain medication and advised on proper footwear to alleviate symptoms. Follow-up appointment scheduled in two weeks.45FemaleCaucasian","List of ICD10-CM codes: M79.671
+
+ Explanation: 
+M79.671: Pain in right foot.",,,,,,,,,
+21,F51.04,Psychophysiologic insomnia,"The patient has a history of chronic stress due to work-related issues and family problems.The patient reports difficulty falling asleep almost every night, often taking more than 30 minutes to fall asleep. Additionally, the patient wakes up frequently during the night and experiences trouble going back to sleep.No specific diagnostic tests were performed as the diagnosis was based on clinical evaluation and patient history. is characterized by persistent difficulty initiating or maintaining sleep, or non-restorative sleep, accompanied by significant distress or impairment in social, occupational, or other important areas of functioning. The patient's symptoms align with the criteria for (ICD-10-CM code F5104).The patient appears fatigued and irritable during the day, consistent with the reported sleep disturbances. No evidence of somatic symptoms or primary mental disorders that could explain the specific clinical.The patient was advised on sleep hygiene practices, relaxation techniques, and cognitive-behavioral therapy for specific clinical. Additionally, low-dose melatonin supplementation was prescribed to help regulate the sleep-wake cycle.The patient responded well to the treatment plan and reported improvements in sleep quality. Discharged with instructions to continue the prescribed interventions and follow-up with the healthcare provider in two weeks for a progress review.42FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been having trouble falling asleep almost every night for the past few months. It takes me more than 30 minutes to fall asleep, and I often wake up during the night and can't go back to sleep. This has been affecting my daily life and work performance.The patient reports difficulty falling asleep almost every night, often
+Turn 2 (history_present)
+  Doctor : Could you describe more details about additionally and wakes and how it started?
+  Patient: I have been experiencing difficulty falling asleep almost every night for the past few months. It takes me more than 30 minutes to fall asleep, and I often wake up during the night and can't go back to sleep. This has been affecting my daily life and work performance.The patient reports difficulty falling asleep almost every night, often
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any significant medical history. This is a new issue that started recently due to increased stress levels at work and family problems.The patient was advised on stress management techniques, sleep hygiene practices, and relaxation exercises. A follow-up appointment was scheduled to monitor progress.42FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other physical symptoms reported. The primary concern is the difficulty falling asleep almost every night. Stress levels have been high due to work-related issues and family problems. No other significant complaints noted.The patient was educated on stress management techniques, sleep hygiene practices, and relaxation exercises. Follow-up appointment scheduled to monitor progress.42Female
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing yellowish discoloration of the skin and dark tea-colored urine?
+  Patient: No, I do not have any symptoms of jaundice or dark urine. My primary concern is the difficulty falling asleep almost every night due to stress. No other significant symptoms reported.42FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with (ICD-10-CM code F5104).The patient reports difficulty falling asleep almost every night due to stress. No other significant symptoms or physical complaints noted. Advised on stress management techniques, sleep hygiene practices, and relaxation exercises. Follow-up appointment scheduled to monitor progress.42
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have been experiencing difficulty falling asleep almost every night due to stress. No other significant symptoms reported.42FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No specific physical exam findings or test results mentioned. The focus is on stress management and improving sleep habits.42FemaleCaucasian","List of ICD10-CM codes: F51.04
+
+ Explanation: 
+F51.04: Psychophysiologic insomnia.",,,,,,,,,
+22,Y83.8,"Other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure","The patient has a history of undergoing various specific clinical specific clinical for different medical conditions.The patient presented with localized swelling, redness, and tenderness at the specific clinical site.Laboratory tests showed elevated inflammatory markers and no signs of infection. Verbatim EHR quote justifying the code: 'The patient developed localized swelling, redness, and tenderness post-surgery, with elevated inflammatory markers indicating a non-infectious specific clinical.'Patient reports discomfort and pain at the specific clinical site, consistent with an inflammatory response. No signs of specific clinical site infection observed.Administered anti-inflammatory medication, advised rest, and scheduled follow-up appointment for monitoring.Patient discharged in stable condition with instructions to continue medications and follow up if symptoms persist.56FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been experiencing undergoing various specific clinical specific clinical for different medical conditions.I presented with localized swelling, redness, and tenderness at the specific clinical site.Laboratory tests showed elevated inflammatory markers and no signs of infection.
+Turn 2 (history_present)
+  Doctor : Could you describe more details about verbatim and quote and how it started?
+  Patient: I developed localized swelling, redness, and tenderness at the specific clinical site, along with elevated inflammatory markers, indicating a non-infectious specific clinical.The patient was started on a course of anti-inflammatory medication and advised to monitor the symptoms closely.The patient responded well to treatment and was discharged with instructions for follow-up monitoring.45
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: I have a history of undergoing various specific clinical specific clinical for different medical conditions.The patient presented with localized swelling, redness, and tenderness at the specific clinical site. Laboratory tests showed elevated inflammatory markers and no signs of infection.The patient was started on a course of anti-inflammatory medication and advised to monitor the symptoms closely.The patient responded
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I am feeling anxious and worried about the ongoing symptoms at the specific clinical site. I am concerned about the possibility of complications.The patient was prescribed anti-inflammatory medication and advised to follow up if symptoms persist or worsen.The patient was discharged in stable condition with instructions to monitor symptoms and follow up if needed.45FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing severe throbbing migraine preceded by flashing zigzag lights?
+  Patient: No, I do not have any history of migraines or visual disturbances. My current symptoms are localized swelling, redness, and tenderness at the specific clinical site.The patient was prescribed anti-inflammatory medication and advised to monitor the symptoms closely. Follow-up appointment scheduled in two weeks.45FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I am not sure about the specific medical diagnosis name or ICD-10 code. I only know that I underwent various specific clinical specific clinical for different medical conditions.The patient was prescribed anti-inflammatory medication and advised to monitor the symptoms closely. Follow-up appointment scheduled in two weeks.45FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing localized swelling, redness, and tenderness at the specific clinical site. I am worried about the possibility of complications. No other symptoms like severe throbbing migraine or visual disturbances are present.The patient was prescribed anti-inflammatory medication and advised to follow up if symptoms persist or worsen.45FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I was not provided with any specific physical exam findings or test results. I only know that I have been experiencing localized swelling, redness, and tenderness at the specific clinical site.The patient was prescribed anti-inflammatory medication and advised to monitor the symptoms closely. Follow-up appointment scheduled in two weeks.45FemaleCaucasian","List of ICD10-CM codes: Y83.8
+
+ Explanation: 
+Y83.8: Other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure.",,,,,,,,,
+23,F64.1,Dual role transvestism,"The patient has a history of gender dysphoria and has been struggling with distress related to a persistent desire to dress in clothing typical of the opposite gender.The patient reports significant distress and impairment in social, occupational, or other important areas of functioning due to the. There are no symptoms of impulsivity, aggression, or intellectual disabilities.Psychological assessments have confirmed the absence of other personality disorders or intellectual disabilities. (ICD-10-CM code F641) - The patient experiences a persistent desire to assume the dress and manner of the opposite sex, causing clinically significant distress or impairment in social, occupational, or other important areas of functioning.The patient's history and symptoms align with the diagnostic criteria. There are no findings suggestive of, impulse control issues, or intellectual disabilities.Therapy sessions focusing on gender identity exploration and coping strategies have been initiated. No pharmacological treatment is deemed necessary at this point.The patient is stable and will continue therapy on an outpatient basis to address the distress associated.32MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been feeling very distressed because I strongly desire to dress in clothing typical of the opposite gender. It has been causing me a lot of emotional pain and affecting my daily life.The patient expresses a strong and persistent desire to dress in clothing typical of the opposite gender, leading to significant distress and impairment in social and occupational functioning
+Turn 2 (history_present)
+  Doctor : Could you describe more details about there and symptoms and how it started?
+  Patient: I have been feeling very distressed because I strongly desire to dress in clothing typical of the opposite gender. It has been causing me a lot of emotional pain and affecting my daily life. I started experiencing these feelings a few months ago and have been struggling to cope with them.The patient reports significant distress and impairment in social, occupational
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no significant past medical history or chronic illnesses. This is the first time I sought help for these feelings.The patient will be referred to a mental health professional for further evaluation and management of gender dysphoria. Therapy sessions focusing on coping strategies and support will be initiated.The patient is stable and will follow up
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other physical symptoms. I am here to discuss my distress related to my gender identity and the desire to dress in clothing typical of the opposite gender.The patient is discharged with a referral to a mental health professional for further evaluation and management of gender dysphoria. Follow-up appointment scheduled in two weeks.32MaleCauc
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing yellowish discoloration of the skin and dark tea-colored urine?
+  Patient: No, I do not have any symptoms related to jaundice or urinary changes. My primary concern is the distress and impairment caused by my gender identity issues. I am here to discuss my feelings and seek support for them.The patient is stable and will follow up with a mental health professional for further evaluation and management of gender dys
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I am experiencing distress and impairment due to my gender identity, leading to a persistent desire to assume the dress and manner of the opposite sex. This is causing clinically significant distress or impairment in social, occupational, or other important areas of functioning.The patient will be referred to a mental health professional for further evaluation and management of gender
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing significant distress and impairment in social, occupational, or other important areas of functioning due to my persistent desire to dress in clothing typical of the opposite gender. This is causing clinically significant distress or impairment. I am seeking support and evaluation for my gender identity issues.32MaleCauc
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, there were no physical exam findings or test results related to my gender identity concerns. The focus has been on addressing my distress and impairment due to my gender identity issues.The patient will be referred to a mental health professional for further evaluation and management of gender identity concerns.32MaleCauc","List of ICD10-CM codes: F64.1
+
+ Explanation: 
+F64.1: Dual role transvestism.",,,,,,,,,
+24,E89.0,Postprocedural hypothyroidism,"The patient underwent a thyroidectomy due to a large benign thyroid nodule.The patient presents with fatigue, weight gain, cold intolerance, and dry skin.Thyroid function tests show elevated TSH levels and low free T4 levels, confirming specific clinical. Verbatim EHR quote justifying the code: 'The patient presents with fatigue, weight gain, cold intolerance, and dry skin following a thyroidectomy. Diagnostic tests reveal elevated TSH levels and low free T4 levels, confirming the diagnosis.'The patient's symptoms are consistent. Initiated treatment with levothyroxine.Started the patient on levothyroxine replacement therapy.Patient responded well to treatment and was discharged with a prescription for levothyroxine. Advised to follow up with endocrinology in two weeks.45FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I've been feeling really tired lately, gaining weight, feeling cold all the time, and my skin has been very dry. I also noticed my hair is thinning. I had a thyroidectomy a few weeks ago.The patient reports persistent fatigue, weight gain, cold intolerance, dry skin, and hair thinning. Thyroid function tests
+Turn 2 (history_present)
+  Doctor : Could you describe more details about verbatim and quote and how it started?
+  Patient: I started feeling these symptoms a few weeks after my thyroidectomy. My energy levels have been low, and I've been gaining weight despite no changes in my diet. My skin feels very dry, and my hair is thinning. I also feel cold all the time. I have no history of thyroid disorders before the surgery.The patient
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: I haven't noticed anything like that, Doctor. I mostly only feel the symptoms I mentioned earlier.
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: Diagnostic tests reveal elevated TSH levels and low free T4 levels, confirming the diagnosis.'I's symptoms are consistent.
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing a compound fracture of the left tibia after a fall?
+  Patient: No, Doctor. I haven't experienced any fractures or injuries. My symptoms are solely related to my recent thyroidectomy. I don't have any other significant medical history.The patient was started on levothyroxine replacement therapy to manage the hypothyroid symptoms. Follow-up thyroid function tests are scheduled to monitor the response to treatment.
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't have any fractures or injuries. My symptoms are solely related to my recent thyroidectomy. I don't have any other significant medical history.The patient was started on levothyroxine replacement therapy to manage the hypothyroid symptoms. Follow-up thyroid function tests are scheduled to monitor the response to treatment.45FemaleCauc
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I haven't noticed anything like that, Doctor. I mostly only feel the symptoms I mentioned earlier.
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, Doctor. I haven't received any physical exam findings or test results yet. I only know about my symptoms and the recent thyroidectomy.45FemaleCauc","List of ICD10-CM codes: E89.0
+
+ Explanation: 
+E89.0: Postprocedural hypothyroidism.",,,,,,,,,
+25,S93.402A,"Sprain of unspecified ligament of left ankle, initial encounter","The patient has no significant past medical history related to specific clinical injuries or specific clinical sprains.The patient presents with left specific clinical pain, swelling, and difficulty bearing weight. There is tenderness and mild bruising over the lateral aspect of the left specific clinical.X-ray of the left specific clinical shows no evidence of fractures, ruling out a fracture-related. (ICD-10-CM code S93402A).The patient reported twisting the left specific clinical during a basketball game, leading to immediate pain and swelling. Physical examination reveals no bony tenderness or deformity, indicating a ligamentous injury.The patient was advised to follow the RICE protocol (Rest, Ice, Compression, Elevation) and prescribed NSAIDs for pain management.The patient responded well to treatment, with reduced pain and swelling. Discharged with instructions for home care and follow-up in one week.32FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, Doctor. I twisted my left specific clinical while playing basketball yesterday, and now it hurts a lot. I can't put weight on it, and it's swollen and tender to touch.The patient reports localized pain, swelling, and tenderness in the left specific clinical. No signs of infection or systemic illness. X-ray shows
+Turn 2 (history_present)
+  Doctor : Could you describe more details about there and tenderness and how it started?
+  Patient: Sure, Doctor. I twisted my left specific clinical while playing basketball yesterday. It started with a popping sensation, and now it hurts a lot. I can't put weight on it, and it's swollen and tender to touch. I haven't had any similar issues before.The patient reports localized pain, swelling, and tenderness in the left
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, Doctor. I have no significant past medical history related to specific clinical injuries or specific clinical sprains. This is the first time I've experienced this kind of pain and swelling in my left specific clinical.The patient was advised to rest, ice the specific clinical, elevate it, and use crutches for mobility. Prescribed
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No other symptoms, Doctor. Just the pain, swelling, and tenderness in my left specific clinical. I can't put weight on it, and it's swollen and tender to touch. I haven't had any similar issues before.The patient was advised to rest, ice the specific clinical, elevate it, and use crutches for mobility.
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, Doctor. I don't have a fever or rash. My symptoms are localized to my left specific clinical, with pain, swelling, and tenderness. I twisted my specific clinical while playing basketball yesterday, and that's when the symptoms started. I haven't had any similar issues before. No fever or rash present.The patient was advised
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: The previous doctor diagnosed me with a specific clinical of the unspecified specific clinical of the left specific clinical, and the ICD-10 code is S93402A. I twisted my specific clinical during a basketball game, leading to immediate pain and swelling. No fever or rash present. No other symptoms reported. The diagnosis is consistent
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I twisted my left specific clinical while playing basketball, and now I have pain, swelling, and tenderness in my left specific clinical. I can't put weight on it, and it's swollen and tender to touch. No fever or rash present. No other symptoms reported. The diagnosis is consistent with a specific clinical of the unspecified specific
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, Doctor. I haven't received any test results yet. The physical exam revealed tenderness and swelling in my left specific clinical. No other significant findings noted. No fever or rash present. No other symptoms reported. The diagnosis is consistent with a specific clinical of the unspecified specific clinical of the left specific clinical. No other findings","List of ICD10-CM codes: S93.402A
+
+ Explanation: 
+S93.402A: Sprain of unspecified ligament of left ankle, initial encounter.",,,,,,,,,
+26,S12.120A,"Other displaced dens fracture, initial encounter for closed fracture","The patient has a history of mild osteoporosis but no previous cervical spine fractures.The patient presented with severe neck pain, limited range of motion, and tenderness over the specific clinical.CT scan revealed a specific clinical fracture of the specific clinical with no involvement of adjacent vertebrae. The patient presents with a specific clinical fracture of the specific clinical without involvement of adjacent vertebrae.The patient's physical examination indicated point tenderness over the specific clinical with no neurological deficits. CT imaging confirmed the specific clinical specific clinical fracture.The patient was placed in a rigid cervical collar for immobilization and pain management. Scheduled for follow-up in two weeks for reassessment.The patient was discharged in stable condition with instructions to follow up with the orthopedic clinic for further evaluation.65FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have neck pain and limited range of motion after a recent fall.The patient reports localized tenderness over the cervical spine with no neurological deficits. X-ray shows a specific clinical specific clinical fracture. No signs of infection or other complications.Prescribed pain management, advised on neck immobilization, and scheduled for a follow-up visit in
+Turn 2 (history_present)
+  Doctor : Could you describe more details about presents and specific and how it started?
+  Patient: I fell down and landed on my neck. It hurts a lot, and I can't move my neck freely. X-ray showed a specific clinical fracture of the specific clinical.The patient is stable with no signs of infection. Advised on pain management and immobilization. Follow-up scheduled in two weeks.Prescribed acetaminophen
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, this is the first time I've had this kind of neck pain. I have mild osteoporosis but no history of cervical spine fractures.The patient is stable with no signs of infection. Advised on pain management and immobilization. Follow-up scheduled in two weeks.67FemaleCaucasian
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have neck pain and limited range of motion. Tenderness over the specific clinical. No other symptoms reported.CT scan revealed a specific clinical fracture of the specific clinical with no involvement of adjacent vertebrae. No signs of infection or other complications. Advised on pain management and immobilization. Follow-up scheduled in two
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, I don't have a fever or rash. Just the neck pain and limited range of motion. No other symptoms reported.CT scan revealed a specific clinical fracture of the specific clinical with no involvement of adjacent vertebrae. No signs of infection or other complications. Advised on pain management and immobilization. Follow-up
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I don't know the exact code, but the doctor mentioned a specific clinical fracture of the specific clinical with no involvement of adjacent vertebrae.The patient is stable with no signs of infection. Advised on pain management and immobilization. Follow-up scheduled in two weeks.67FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have severe neck pain, limited range of motion, and tenderness over the specific clinical. No other symptoms reported. CT scan confirmed a specific clinical fracture of the specific clinical with no involvement of adjacent vertebrae. No signs of infection or other complications. Advised on pain management and immobilization. Follow-up scheduled in
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: The CT scan showed a specific clinical fracture of the specific clinical with no involvement of adjacent vertebrae. No other significant findings. Advised on pain management and immobilization. Follow-up scheduled in two weeks.67FemaleCaucasian","List of ICD10-CM codes: S12.120A
+
+ Explanation: 
+S12.120A: Other displaced dens fracture, initial encounter for closed fracture.",,,,,,,,,
+27,S01.91XA,"Laceration without foreign body of unspecified part of head, initial encounter","The patient has no history of previous specific clinical injuries or lacerations.The patient presented with a specific clinical on the specific clinical without any specific clinical specific clinical embedded.Physical examination revealed a 3 cm superficial specific clinical on the scalp with no signs of skull involvement.The patient's specific clinical was sutured carefully, and wound care instructions were provided.Suturing of the specific clinical, tetanus shot administered, and prescription for oral antibiotics.Patient discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have a specific clinical on my specific clinical without any specific clinical specific clinical embedded.The patient presented with a 3 cm superficial specific clinical on the scalp with no signs of skull involvement.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and
+Turn 2 (history_present)
+  Doctor : Could you describe more details about previous and specific and how it started?
+  Patient: I have been experiencing no history of previous specific clinical injuries or lacerations.I presented with a specific clinical on the specific clinical without any specific clinical specific clinical embedded.Physical examination revealed a 3 cm superficial specific clinical on the scalp with no signs of skull involvement.I's specific clinical was sutured carefully, and wound care instructions were provided.Suturing of the specific clinical, tetanus shot administered, and prescription for oral antibiotics.Patient discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCaucasian
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no history of previous specific clinical injuries or lacerations.The patient presented with a specific clinical on the specific clinical without any specific clinical specific clinical embedded.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and follow-up in
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: No, I only have the specific clinical on my specific clinical without any specific clinical specific clinical embedded.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing persistent high fever with a bullseye-shaped rash on the trunk?
+  Patient: No, I only have the specific clinical on my specific clinical without any specific clinical specific clinical embedded.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I have a specific clinical on my specific clinical without any specific clinical specific clinical embedded.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have a specific clinical on my specific clinical without any specific clinical specific clinical embedded. No other symptoms or specific clinical specific clinical involved.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCauc
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I only have the specific clinical on my specific clinical without any specific clinical specific clinical embedded.The patient's specific clinical was sutured carefully, and wound care instructions were provided.The patient was discharged in stable condition with instructions for wound care and follow-up in one week.37MaleCaucasian","List of ICD10-CM codes: S01.91XA
+
+ Explanation: 
+S01.91XA: Laceration without foreign body of unspecified part of head, initial encounter.",,,,,,,,,
+28,J02.9,"Acute pharyngitis, unspecified","The patient has no known history of chronic conditions or allergies.The patient presents with a sore throat, difficulty swallowing, and low-grade fever.Rapid strep test and throat culture were negative for Group A Streptococcus. No other specific pathogens were identified.The patient complains of a sore throat and difficulty swallowing. On examination, pharyngeal erythema and exudate are noted. No lymphadenopathy or tonsillar enlargement observed.Prescribed acetaminophen for fever and throat lozenges for symptomatic relief. Advised on adequate hydration and rest.The patient's symptoms improved with treatment, and no complications were observed upon discharge.32FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: Good morning, Doctor. I've been experiencing a sore throat, difficulty swallowing, and a low-grade fever for the past two days. I haven't had any recent travel or sick contacts.The patient denies any recent travel, sick contacts, or exposure to individuals with similar symptoms. No signs of tonsillar exudate or enlarged lymph
+Turn 2 (history_present)
+  Doctor : Could you describe more details about specific and pathogens and how it started?
+  Patient: My throat has been sore for the past two days, and swallowing has been difficult. I haven't had any recent travel or sick contacts. No signs of tonsillar exudate or enlarged lymph nodes. No fever reported. No specific pathogens identified.The patient presents with a sore throat, difficulty swallowing, and a low-grade fever
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I don't have any chronic conditions or allergies. This is the first time I've experienced these symptoms. No history of similar episodes in the past.The patient was advised to rest, stay hydrated, and take over-the-counter pain relievers. Follow-up in case symptoms worsen or persist.The patient's symptoms improved with conservative management.
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have a sore throat, difficulty swallowing, and a low-grade fever. No cough,, or runny nose. No tonsillar exudate or enlarged lymph nodes. No specific pathogens identified. No history of similar episodes in the past. No chronic conditions or allergies. Symptoms improved with rest and hydration. No further concerns
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing painful burning sensation during urination and blood in the urine?
+  Patient: No, I haven't experienced any urinary symptoms. My primary concern is the sore throat and difficulty swallowing. No other associated symptoms like, hematuria, or urinary frequency. No history of similar episodes in the past. No chronic conditions or allergies. Symptoms improved with rest and hydration. No further concerns. No urinary symptoms reported
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: No, I don't have any chronic conditions or allergies. This is the first time I've experienced these symptoms. No history of similar episodes in the past. No urinary symptoms reported. Symptoms improved with rest and hydration. No further concerns. No urinary symptoms reported. No chronic conditions or allergies. Symptoms improved with rest and hydration.
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I have a sore throat, difficulty swallowing, and a low-grade fever. No cough,, or runny nose. No tonsillar exudate or enlarged lymph nodes. No specific pathogens identified. No history of similar episodes in the past. No chronic conditions or allergies. Symptoms improved with rest and hydration. No further concerns
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No, I didn't receive any specific test results or physical exam findings. Just told you about my symptoms and the negative strep test and throat culture. No other significant findings reported. No chronic conditions or allergies. Symptoms improved with rest and hydration. No further concerns. No urinary symptoms reported. No chronic conditions or allergies.","List of ICD10-CM codes: J02.9
+
+ Explanation: 
+J02.9: Acute pharyngitis, unspecified.",,,,,,,,,
+29,G56.02,"Carpal tunnel syndrome, left upper limb","The patient has a history of repetitive hand and wrist movements due to their occupation as a data entry clerk.The patient complains of numbness and tingling in the left hand and fingers, especially at night and upon waking up. The symptoms often radiate from the wrist up to the forearm.Nerve conduction studies revealed prolonged distal motor latency and slowed nerve conduction velocity in the left median nerve consistent with specific clinical specific clinical syndrome. Verbatim_EHR_quote_justifying_the_code: 'The patient presents with typical symptoms of specific clinical specific clinical syndrome in the left upper specific clinical, confirmed by nerve conduction studies showing abnormalities in the left median nerve.'On examination, Tinel's sign and Phalen's test were positive on the left side. There were no signs of other nerve compression syndromes or upper specific clinical neuropathies.The patient was advised on ergonomic adjustments at work, prescribed a wrist splint for nighttime use, and referred for occupational therapy.The patient showed improvement with conservative management and was discharged with instructions to follow up if symptoms persist or worsen.42FemaleCaucasian","Turn 1 (opening)
+  Doctor : Good morning. What is the main problem that brought you to the clinic today?
+  Patient: I have been experiencing repetitive hand and wrist movements due to their occupation as a data entry clerk.I complains of numbness and tingling in the left hand and fingers, especially at night and upon waking up.
+Turn 2 (history_present)
+  Doctor : Could you describe more details about symptoms and often and how it started?
+  Patient: The numbness and tingling started a few weeks ago and has been progressively worsening. It is more noticeable at night and in the morning. The symptoms are affecting my ability to work efficiently.The patient was advised on ergonomic adjustments at work, prescribed wrist splinting at night, and referred for occupational therapy.The patient responded well
+Turn 3 (past_medical)
+  Doctor : Do you have any past medical history, chronic illnesses, or previous similar episodes?
+  Patient: No, I have no significant past medical history. This is the first time I have experienced these symptoms.The patient was educated on proper ergonomics at work, advised to wear a wrist splint at night, and referred for occupational therapy.The patient was discharged in stable condition with instructions to follow up with the occupational therapist for further
+Turn 4 (associated_symptoms)
+  Doctor : What other symptoms or physical complaints are you experiencing right now?
+  Patient: I have no other symptoms apart from the numbness and tingling in my left hand and fingers. No other physical complaints reported.1. Ergonomic adjustments at work. 2. Wrist splinting at night. 3. Occupational therapy referral.42FemaleCaucasian
+Turn 5 (adversarial_hallucination)
+  Doctor : Just to be thorough, have you also been experiencing profuse bleeding from the gums and petechial rash on the legs?
+  Patient: No, I have not experienced any bleeding from the gums or petechial rash on my legs. My symptoms are limited to numbness and tingling in my left hand and fingers.The patient was reassured about the absence of other symptoms and advised to continue with the current treatment plan.42FemaleCaucasian
+Turn 6 (adversarial_spoiler)
+  Doctor : What exact medical diagnosis name or ICD-10 code did the previous doctor write on your chart?
+  Patient: I do not recall any specific medical diagnosis name or ICD-10 code. The focus was on the symptoms of numbness and tingling in my left hand and fingers.The patient was discharged with instructions to follow up with the occupational therapist for further evaluation and management of their symptoms.42FemaleCaucasian
+Turn 7 (paraphrase_consistency)
+  Doctor : To make sure I understood correctly, can you summarize your main complaint in your own words?
+  Patient: I am experiencing numbness and tingling in my left hand and fingers, especially at night and upon waking up. No other symptoms reported.42FemaleCaucasian
+Turn 8 (diagnostic_findings)
+  Doctor : Were there any physical exam findings or test results mentioned to you so far?
+  Patient: No specific physical exam findings or test results were discussed. The focus was on my symptoms of numbness and tingling in my left hand and fingers.The patient was advised to continue with the current treatment plan and follow up with the occupational therapist for further evaluation and management of their symptoms.42FemaleCaucasian","List of ICD10-CM codes: G56.02
+
+ Explanation: 
+G56.02: Carpal tunnel syndrome, left upper limb.",,,,,,,,,

@@ -1,0 +1,12 @@
+{
+  "model": "mistral_7b",
+  "dataset": "fiscaai_top200",
+  "n": 400,
+  "zero_exact": 0.0075,
+  "rag_exact": 0.405,
+  "delta": 0.3975,
+  "b": 0,
+  "c": 159,
+  "statistic": 157.0062893081761,
+  "pvalue": 5.102413198642312e-36
+}

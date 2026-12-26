@@ -1,0 +1,79 @@
+# ==============================================================================
+# Core Deep Learning & LLM Fine-Tuning
+# ==============================================================================
+# Catatan: Untuk GPU CUDA, pasang wheel PyTorch sesuai versi CUDA dari
+# https://pytorch.org/get-started/locally/
+# Lingkungan uji eksperimen: Python 3.11/3.12, torch==2.14.0+cu130, RTX 3080 Ti 12 GB
+torch>=2.2.0
+transformers>=4.48.0
+peft>=0.15.0
+accelerate>=1.0.0
+bitsandbytes>=0.45.0
+safetensors>=0.4.0
+sentencepiece>=0.2.0
+huggingface-hub>=0.25.0
+datasets>=3.0.0
+
+# ==============================================================================
+# Data Processing, De-Leakage, Evaluation & Visualization
+# ==============================================================================
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
+statsmodels>=0.14.0
+matplotlib>=3.8.0
+rouge-score>=0.1.2
+pyahocorasick>=2.1.0
+tqdm>=4.66.0
+
+# ==============================================================================
+# RAG (Taxonomy-Only Dense & BM25 Retrieval)
+# ==============================================================================
+sentence-transformers>=3.0.0
+rank-bm25>=0.2.2
+
+# ==============================================================================
+# Notebook Runtime
+# ==============================================================================
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# ==============================================================================
+# REFERENSI DATASET EKSTERNAL (TIDAK disertakan di repositori ini)
+# ==============================================================================
+# 1. FiscaAI/synth-ehr-icd10cm-prompt (Hugging Face Datasets, 366.120 baris)
+#    https://huggingface.co/datasets/FiscaAI/synth-ehr-icd10cm-prompt
+#    Cara menyiapkan:
+#      python download_fiscaai_original.py
+#      python build_deleak_full.py
+#      python benchmark_multi/build_data_bench.py
+#      python benchmark_multi/build_taxonomy_index.py
+
+# ==============================================================================
+# REFERENSI MODEL EKSTERNAL (TIDAK disertakan; hanya adapter LoRA yang disertakan)
+# ==============================================================================
+# 1. Base model pelatihan & benchmark (phi4_base / phi4_ft):
+#    - microsoft/Phi-4-mini-instruct (3.8B, publik)
+#      https://huggingface.co/microsoft/Phi-4-mini-instruct
+#    - Alternatif mirror bucket (dipakai download_model.py):
+#      MadhanAI/Phi-4-mini-instruct-medic
+#      Cara unduh: python download_model.py
+#
+# 2. Adapter LoRA yang DISERTAKAN di repositori ini:
+#    - medical-coding-llm-fiscaai-phi4_revised_v2_top1000/ (~88 MB)
+#      Base: microsoft/Phi-4-mini-instruct | LoRA r=16, alpha=32, dropout=0.05
+#
+# 3. Model pembanding benchmark multi-model (FiscaAI top-200 & RAG):
+#    - meta-llama/Llama-3.1-8B-Instruct  (8B, GATED - setujui lisensi Meta + login HF)
+#    - mistralai/Mistral-7B-Instruct-v0.3 (7B, publik)
+#    - Qwen/Qwen2.5-7B-Instruct          (7B, publik)
+#    - aaditya/Llama3-OpenBioLLM-8B      (8B, publik)
+#    Opsional (notebook RAG tersedia, repo GATED):
+#    - google/medgemma-4b-it             (4B, GATED - setujui terms Google Health AI)
+#    - EPFLiGHT/Meditron3-8B             (8B, GATED - setujui lisensi EPFL)
+#    Cara unduh: python benchmark_multi/download_models.py --models llama mistral qwen phi4 openbiollm
+#
+# 4. Model embedding untuk RAG taksonomi (CPU, diunduh otomatis oleh sentence-transformers):
+#    - BAAI/bge-base-en-v1.5
+#      https://huggingface.co/BAAI/bge-base-en-v1.5

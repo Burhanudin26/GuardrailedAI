@@ -1,0 +1,12 @@
+{
+  "model": "phi4_base",
+  "dataset": "fiscaai_top200",
+  "n": 400,
+  "zero_exact": 0.0675,
+  "rag_exact": 0.3375,
+  "delta": 0.27,
+  "b": 8,
+  "c": 116,
+  "statistic": 92.33064516129032,
+  "pvalue": 7.333978325091787e-22
+}

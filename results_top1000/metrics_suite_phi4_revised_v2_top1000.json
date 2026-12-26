@@ -1,0 +1,159 @@
+{
+  "config": {
+    "pred_files": [
+      "ft=pred_ft_phi4_revised_v2_top1000.csv"
+    ],
+    "tokenizer": "d:\\Bimbingan\\Burhanudin\\Percobaan\\MedicalQuestioner\\models\\Phi-4-mini-instruct-medic",
+    "max_len_train": 1024,
+    "max_len_infer": 2048
+  },
+  "models": {
+    "ft": {
+      "n": 13574,
+      "exact_raw": 0.9268454398114041,
+      "exact_norm": 0.9268454398114041,
+      "exact_norm_ci95": [
+        0.9268454398114041,
+        0.9224252246942685,
+        0.9312656549285399
+      ],
+      "hierarchical": 0.927950493590688,
+      "hierarchical_ci95": [
+        0.927950493590688,
+        0.9236021069692059,
+        0.9323707087078238
+      ],
+      "precision_micro": 0.9268454398114041,
+      "recall_micro": 0.9268454398114041,
+      "f1_micro": 0.9268454398114041,
+      "precision_macro": 0.9097736179426976,
+      "recall_macro": 0.9002975298726933,
+      "f1_macro": 0.9001106923713404,
+      "parse_failure_rate": 0.0,
+      "label_space_source": "file",
+      "label_space_n": 1000,
+      "valid_syntax_rate": 0.9990422867246206,
+      "valid_labelset_rate": 0.9980845734492412,
+      "hallucination_rate": 0.0019154265507588253,
+      "valid_ontology_rate": 0.9995579784882864,
+      "set_metrics": {
+        "exact_set_match": 0.9278031530867835,
+        "jaccard_mean": 0.9278031530867835,
+        "precision_micro": 0.9278031530867835,
+        "recall_micro": 0.9278031530867835,
+        "f1_micro": 0.9278031530867835,
+        "precision_macro": 0.9116368117163002,
+        "recall_macro": 0.9020817922711754,
+        "f1_macro": 0.9019283252058129
+      },
+      "top_error_pairs": [
+        {
+          "gold": "V43.52XA",
+          "pred": "V43.62XA",
+          "n": 13
+        },
+        {
+          "gold": "C7B.09",
+          "pred": "C7B",
+          "n": 13
+        },
+        {
+          "gold": "J14",
+          "pred": "J13",
+          "n": 10
+        },
+        {
+          "gold": "S61.215A",
+          "pred": "S61.213A",
+          "n": 9
+        },
+        {
+          "gold": "M47.817",
+          "pred": "M47.816",
+          "n": 8
+        },
+        {
+          "gold": "S72.341A",
+          "pred": "S72.351A",
+          "n": 7
+        },
+        {
+          "gold": "S32.039A",
+          "pred": "S32.049A",
+          "n": 7
+        },
+        {
+          "gold": "B96.20",
+          "pred": "B96.29",
+          "n": 7
+        },
+        {
+          "gold": "N30.00",
+          "pred": "N30.90",
+          "n": 7
+        },
+        {
+          "gold": "W01.198A",
+          "pred": "W01.190A",
+          "n": 6
+        }
+      ],
+      "subgroups_note_length": {
+        "pendek": {
+          "n": 4531,
+          "exact_norm": 0.9324652394614875,
+          "hierarchical": 0.9344515559479144,
+          "parse_failure_rate": 0.0
+        },
+        "sedang": {
+          "n": 4518,
+          "exact_norm": 0.9205400619743249,
+          "hierarchical": 0.9207613988490483,
+          "parse_failure_rate": 0.0
+        },
+        "panjang": {
+          "n": 4525,
+          "exact_norm": 0.9275138121546961,
+          "hierarchical": 0.9286187845303867,
+          "parse_failure_rate": 0.0
+        }
+      },
+      "truncation": {
+        "n": 13574,
+        "mean_tokens": 190.0733019006925,
+        "p50_tokens": 186.0,
+        "p95_tokens": 261.0,
+        "max_tokens": 433,
+        "truncation_rate_train_1024": 0.0,
+        "truncation_rate_infer_2048": 0.0
+      }
+    }
+  },
+  "mcnemar": {},
+  "holm": {},
+  "baseline": null,
+  "seed_runs": null,
+  "summary": {
+    "ft": {
+      "n": 13574,
+      "exact_norm": 0.9268454398114041,
+      "exact_norm_ci95": [
+        0.9268454398114041,
+        0.9224252246942685,
+        0.9312656549285399
+      ],
+      "hierarchical": 0.927950493590688,
+      "hierarchical_ci95": [
+        0.927950493590688,
+        0.9236021069692059,
+        0.9323707087078238
+      ],
+      "f1_macro": 0.9001106923713404,
+      "parse_failure_rate": 0.0,
+      "valid_syntax_rate": 0.9990422867246206,
+      "valid_labelset_rate": 0.9980845734492412,
+      "valid_ontology_rate": 0.9995579784882864,
+      "label_space_source": "file"
+    }
+  }
+}
